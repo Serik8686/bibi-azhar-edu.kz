@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бибі-Ажар бөбекжай-балабақшасы</title>
+<meta name="claude:search" content="Балабақшаның көп бетті ресми сайты: балабақша туралы, ұжым, лицензиялар, құжаттар, әдістемелік жұмыс, топтар, ата-аналарға, денсаулық бөлімдері, фотогалереялар және құжат қарау терезесі. Жарқын көк және күн сары түсті мектепке дейінгі мекеме сайты. Kindergarten website with photo galleries and document viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--pink:#ff5fa2;--green:#2fbf63;--purple:#8a5cf6;--orange:#ff9a3d;--bg:light-dark(#fff9ec,#0e1a2b);--ink:light-dark(#1b2a3a,#eef3fa);--soft:light-dark(#4f5d6d,#a9b7c8);--sky:#1e7fd0;--sun:#ffc83d;--coral:#ff6b57;--card:light-dark(#ffffff,#16263b);--line:light-dark(#e9e3d3,#23364f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) radial-gradient(light-dark(#ffe7b0,#1a2c45) 1.2px,transparent 1.4px) 0 0/26px 26px;color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:900}
+h2{font-size:clamp(28px,4.5vw,42px)}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:80px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.btn{box-shadow:0 5px 0 #d99a00;transition:transform .15s,box-shadow .15s;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font:800 16px Nunito,sans-serif;text-decoration:none;background:var(--sun);color:#1b2a3a;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #d99a00}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #d99a00}
+.wave{display:block;width:100%;height:60px}
+@keyframes float{50%{transform:translateY(-12px)}}@keyframes drift{from{transform:translateX(-30px)}to{transform:translateX(30px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(min-width:1440px){body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:96px;z-index:5;pointer-events:none;background:#b03fc0 url(img/edge-l.svg) center top/96px auto repeat-y}
+body::before{left:0}
+.hero,.ptop,.groups,.gwave,.contact,.hills,footer{position:relative;z-index:6}
+body::after{right:0;background-image:url(img/edge-r.svg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;z-index:20;background:var(--sky);color:#fff}
+.hb{background:url(img/banner-top.jpg) center/cover no-repeat;height:max(150px,calc(100vw * 537 / 2576))}
+.hb .bar{align-items:flex-start;padding-block:16px}
+@media(max-width:700px){.hb{background-position:80% center}}
+.logo{text-shadow:0 2px 0 #d6336c,0 3px 10px #0006}
+.logo span{font-size:clamp(30px,4.6vw,68px);color:#ffe14d;line-height:1}.hb .logo small{font-size:clamp(16px,2.1vw,30px);margin-top:6px!important;color:#fff;opacity:1;font-weight:800;margin-top:2px}
+.hb .burger{background:#00000066}
+.logo svg{width:clamp(44px,5vw,64px);height:auto}
+.hc a{background:#00000055!important;backdrop-filter:blur(3px)}
+.ub{background:#0f4f8a;font-size:14px;font-weight:700}
+.ub .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:flex-end;align-items:center;padding-block:6px}
+.uc{margin-right:auto;display:flex;gap:6px 18px;flex-wrap:wrap;font-size:15px;font-weight:800}
+.ub a{text-decoration:none;opacity:.92}.ub a:hover{opacity:1;text-decoration:underline}
+.ub button{background:#ffc83d;color:#1b2a3a;border:0;border-radius:999px;padding:4px 12px;font:800 13px Nunito,sans-serif;cursor:pointer}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:7px;background:linear-gradient(90deg,#ff6b57 0 16.6%,#ff9a3d 0 33.3%,#ffc83d 0 50%,#2fbf63 0 66.6%,#4fb3ff 0 83.3%,#8a5cf6 0)}
+.bar{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:20px;line-height:1.1;flex:none}
+.logo small{display:block;font-weight:600;font-size:13px;opacity:.85}
+#nav{background:#1668b0}
+.hc{margin-left:auto;display:flex;gap:20px;font-weight:800;font-size:15px}.hc a{text-decoration:none;background:#ffffff26;padding:8px 14px;border-radius:999px}
+@media(max-width:1180px){.hc{display:none}}
+#menu{list-style:none;margin:0 auto;padding:6px 12px;gap:2px;display:flex;justify-content:center;max-width:1440px}
+#menu li{position:relative}
+#menu>li>a,#menu>li>button{white-space:nowrap;display:flex;align-items:center;padding:8px 10px;border-radius:10px;font:800 16.5px Nunito,sans-serif;color:#fff;text-decoration:none;background:none;border:0;cursor:pointer;min-height:44px}
+#menu>li>a:hover,#menu>li>button:hover,#menu li.open>button{background:#ffffff26}
+#menu li.cur>a,#menu li.cur>button{background:#ffc83d;color:#1b2a3a;box-shadow:0 3px 0 #d99a00}
+#menu button::after{content:"";display:inline-block;margin-left:6px;border:5px solid transparent;border-top-color:currentColor;margin-top:5px}
+.sub{display:none;position:absolute;top:100%;right:0;min-width:360px;background:var(--card);color:var(--ink);border-radius:14px;padding:10px;list-style:none;margin:6px 0 0;box-shadow:0 14px 34px #0003;border-top:5px solid #ffc83d}
+#menu>li:nth-child(-n+3) .sub{left:0;right:auto}
+.sub a{display:block;padding:11px 16px;border-radius:10px;text-decoration:none;font-size:17px;font-weight:700}
+.sub a:hover{background:light-dark(#eef6ff,#1f3654);color:var(--sky)}
+li.open>.sub{display:block}
+.burger{display:none;margin-left:auto;background:#ffffff26;border:0;color:#fff;border-radius:10px;width:46px;height:46px;font-size:22px;cursor:pointer}
+@media(max-width:1440px) and (min-width:1181px){#menu>li>a,#menu>li>button{font-size:15px;padding:8px 7px}}
+@media(max-width:1180px){.burger{display:block}#nav{display:none;position:absolute;left:0;right:0;top:100%;background:#1668b0;padding:8px 16px 16px;max-height:80vh;overflow:auto}#nav.show{display:block}#menu{flex-direction:column;padding:0}.sub,#menu>li:nth-child(-n+3) .sub{position:static;box-shadow:none;margin:0 0 6px 12px}}
+</style>
+<style>
+#eyebar{display:none;background:#000;color:#fff;padding:8px 0;font:700 16px Arial,sans-serif;position:relative;z-index:30}
+html.eye #eyebar{display:block}
+#eyebar .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+#eyebar span{margin-right:4px}
+#eyebar button{font:700 16px Arial,sans-serif;min-width:44px;min-height:40px;padding:0 10px;margin:0 2px;border:2px solid #fff;border-radius:6px;background:#000;color:#fff;cursor:pointer}
+#eyebar button[aria-pressed=true]{background:#ffd400;color:#000;border-color:#ffd400}
+html.eye{--eb:#fff;--ef:#000;--el:#00e}
+html.eye[data-ec=dark]{--eb:#000;--ef:#fff;--el:#ffd400}
+html.eye[data-ec=blue]{--eb:#9dd1ff;--ef:#063462;--el:#063462}
+html.eye body{zoom:var(--ez,1.15)}
+html.eye body *:not(#eyebar):not(#eyebar *){background:var(--eb)!important;color:var(--ef)!important;border-color:var(--ef)!important;box-shadow:none!important;text-shadow:none!important;font-family:Arial,sans-serif!important;animation:none!important;transform:none!important}
+html.eye body{background:var(--eb)!important}
+html.eye body a{color:var(--el)!important;text-decoration:underline!important}
+html.eye body::before,html.eye body::after,html.eye svg[aria-hidden],html.eye .cloud,html.eye .balloon,html.eye .wave,html.eye .gwave,html.eye .hills,html.eye header::after{display:none!important}
+html.eye .hb{height:auto!important}
+html.eye .tile svg,html.eye .links a svg{display:none}
+html.eye .tile,html.eye .gcard,html.eye .fact,html.eye .doc,html.eye .links a,html.eye .rc,html.eye .cards3 div,html.eye .staff div,html.eye .side,html.eye .hcard,html.eye .ulinks a,html.eye .btn,html.eye .pill,html.eye .photos button,html.eye #menu>li>a,html.eye #menu>li>button{border:2px solid var(--ef)!important}
+html.eye #menu li.cur>a,html.eye #menu li.cur>button,html.eye .side a.on{background:var(--ef)!important;color:var(--eb)!important}
+html.eye img{filter:grayscale(1)}
+html.eye #menu{flex-wrap:wrap;gap:6px}html.eye #menu>li>a,html.eye #menu>li>button{white-space:normal}
+html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!important}
+</style>
+<div id="eyebar" role="region" aria-label="Нашар көретіндерге арналған баптаулар"><div class="wrap">
+<div><span>Қаріп өлшемі:</span><button data-ez="1.15">A</button><button data-ez="1.35" style="font-size:19px">A+</button><button data-ez="1.6" style="font-size:22px">A++</button></div>
+<div><span>Түс:</span><button data-ec="light">Ақ</button><button data-ec="dark">Қара</button><button data-ec="blue">Көк</button></div>
+<div><span>Суреттер:</span><button id="eimg">Өшіру</button></div>
+<button id="eoff">Кәдімгі нұсқа</button>
+</div></div>
+<header>
+ <div class="ub"><div class="wrap"><span class="uc"><a href="tel:+77778865757">☎ 8 777 886 57 57</a><a href="mailto:bbibiazhar@mail.ru">✉ bbibiazhar@mail.ru</a></span><a href="#symbols">Мемлекеттік рәміздер</a><a href="#head">Меңгеруші блогы</a><button id="eye" aria-pressed="false">Нашар көретіндерге арналған нұсқа</button></div></div>
+ <div class="hb"><div class="wrap bar">
+  <a class="logo" href="#home">
+   
+   <span>«Бибі-Ажар»<small>бөбекжай-балабақшасы</small></span>
+  </a>
+  <span style="flex:1"></span><button class="burger" id="burger" aria-label="Мәзір" aria-expanded="false">☰</button>
+ </div></div>
+ <nav id="nav"><ul id="menu"></ul></nav>
+</header>
+
+<div id="homeView">
+
+<style>
+.hero{background:linear-gradient(180deg,#1e7fd0,#4fb3ff);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.cloud{position:absolute;fill:#fff;opacity:.9;animation:drift 9s ease-in-out infinite alternate}
+.sun{position:absolute;right:-50px;top:-50px;width:200px;animation:spin 40s linear infinite;opacity:.95}
+.hero .wave{position:relative;z-index:1;margin-top:-20px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:center;padding-block:50px 30px}
+.hero .wrap>div:first-child{text-align:center}.hero .wrap>div:first-child p{margin-inline:auto}.hero .btns{justify-content:center}
+.hero h1{font-size:clamp(30px,4vw,48px);color:var(--sun);text-shadow:4px 4px 0 #ff6b57}
+.hero p{font-size:clamp(18px,1.5vw,21px);max-width:32em}
+.lead{font-weight:800;opacity:.95;font-size:clamp(16px,1.4vw,19px)!important;line-height:1.45}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;border:8px solid #fff;box-shadow:12px 12px 0 var(--sun)}
+.balloon{position:absolute;width:46px;animation:float 4s ease-in-out infinite}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero">
+ 
+ <svg class="cloud" style="left:34%;top:14px;width:130px" viewBox="0 0 150 60" aria-hidden="true"><path d="M30 55a22 22 0 0 1 4-43 30 30 0 0 1 56-4 22 22 0 0 1 36 18 16 16 0 0 1 2 29z"/></svg>
+ <div class="wrap">
+  <div>
+   <p class="lead">Түркістан облысының адами әлеуетті дамыту басқармасының Отырар ауданының адами әлеуетті дамыту бөлімі «Бибі-Ажар» бөбекжай-балабақшасы ЖШС ресми сайтына</p>
+   <h1>ҚОШ КЕЛДІҢІЗДЕР!</h1>
+   <p><b>Бибі-Ажар – жарқын келешекке сеніммен.</b> «Бибі-Ажар» бөбекжай балабақшасы – балалардың әрбір қадамын қолдап, сапалы білім мен тәрбие беруге бағытталған заманауи мекеме.</p>
+   <div class="btns"><a class="btn" href="#about">Балабақша туралы</a><a class="btn alt" href="#admission">Балабақшаға тіркелу</a></div>
+  </div>
+  <div style="position:relative"><img id="heroImg" alt="«Бибі-Ажар» балабақшасы"><svg class="balloon" style="left:-18px;top:-30px" viewBox="0 0 40 70" aria-hidden="true"><ellipse cx="20" cy="20" rx="17" ry="20" fill="#ff5fa2"/><path d="M20 40q-4 14 2 28" stroke="#fff" stroke-width="2" fill="none"/></svg><svg class="balloon" style="right:10px;bottom:-34px;animation-delay:-2s" viewBox="0 0 40 70" aria-hidden="true"><ellipse cx="20" cy="20" rx="17" ry="20" fill="#2fbf63"/><path d="M20 40q-4 14 2 28" stroke="#fff" stroke-width="2" fill="none"/></svg></div>
+ </div>
+ <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0V60H0z" fill="var(--bg)"/></svg>
+</section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;padding-block:20px 10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:22px 12px;border-radius:26px;color:#fff;text-decoration:none;font-weight:900;font-size:17px;line-height:1.2;box-shadow:0 7px 0 #0002;transition:transform .2s}
+.tile:hover{transform:translateY(-6px) rotate(-2deg)}
+.tile svg{width:58px;height:58px}
+</style>
+<div class="wrap tiles" id="tiles"></div>
+
+<style>
+.about{padding:64px 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.about p{color:var(--soft);max-width:38em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fact{border-radius:24px;padding:20px;color:#1b2a3a;transform:rotate(-1.5deg);box-shadow:0 6px 0 #0001}
+.fact:nth-child(1){background:#d9efff}.fact:nth-child(2){background:#ffe0e8;transform:rotate(1.5deg)}.fact:nth-child(3){background:#fff1c2;transform:rotate(1deg)}.fact:nth-child(4){background:#dcf7e3;transform:rotate(-1deg)}
+.fact b{display:block;font-size:40px;font-weight:900;color:var(--sky);line-height:1.05}
+.fact:nth-child(2) b{color:#e8405e}.fact:nth-child(3) b{color:#c78800}.fact:nth-child(4) b{color:#1f9e4f}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about">
+ <div class="wrap">
+  <div>
+   <h2>Біз туралы</h2>
+   <p>2016 жылы ашылғаннан бері біз шығармашылық пен интеллектуалдық дамуға ерекше көңіл бөліп, қауіпсіз және ынтымақтастыққа негізделген орта ұсынамыз. Әр бала үшін жеке қолдау мен жаңашыл әдістер қолдана отырып, болашақ ұрпақтың жарқын жолын қамтамасыз етеміз.</p>
+   <a class="btn" href="#about">Толығырақ</a>
+  </div>
+  <div class="facts">
+   <div class="fact"><b>2016</b>жылы ашылды</div>
+   <div class="fact"><b>50</b>орынға арналған</div>
+   <div class="fact"><b>17</b>қызметкер, оның 6-ы педагог</div>
+   <div class="fact"><b>2</b>топ және 2 ойын алаңы</div>
+  </div>
+ </div>
+</section>
+
+<style>
+.groups{background:var(--sun);color:#1b2a3a;padding:30px 0 40px}
+.gwave{display:block;width:100%;height:50px;background:var(--bg)}
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:18px}
+.gcard{background:#fff;border-radius:26px;overflow:hidden;text-decoration:none;display:block;border:8px solid #fff;box-shadow:0 10px 0 #e0a800;transform:rotate(-1.5deg);transition:transform .2s}
+.gcard:nth-child(2){transform:rotate(1.5deg)}.gcard:hover{transform:rotate(0) scale(1.02)}
+.gcard img{border-radius:18px}
+.gcard img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.gcard h3{font-size:23px;padding:18px 22px 22px;margin:0}
+@media(max-width:700px){.gr{grid-template-columns:1fr}}
+</style>
+<svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50V25q180-30 360 0t360 0 360 0 360 0v25z" fill="#ffc83d"/></svg>
+<section class="groups">
+ <div class="wrap">
+  <h2>Біздің топтарымыз</h2>
+  <div class="gr">
+   <a class="gcard" href="#ertostik"><img id="g1" alt="«Ертөстік» ересек тобы"><h3>«Ертөстік» ересек тобы</h3></a>
+   <a class="gcard" href="#altyn-saqa"><img id="g2" alt="«Алтын сақа» ортаңғы тобы"><h3>«Алтын сақа» ортаңғы тобы</h3></a>
+  </div>
+ </div>
+</section>
+<svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v25q180 30 360 0t360 0 360 0 360 0V0z" fill="#ffc83d"/></svg>
+
+<style>
+.hd{padding:56px 0 10px}
+.hd .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.hcard{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;background:var(--card);border-radius:28px;padding:22px;border:4px solid #ff5fa2;box-shadow:0 8px 0 #ff5fa244}
+.hcard img{width:150px;height:190px;object-fit:cover;object-position:top;border-radius:20px}
+.hcard small{color:#e8405e;font-weight:800}.hcard h3{font-size:24px;margin:.2em 0 .5em}
+.ulinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.ulinks h2{grid-column:1/-1;font-size:28px;margin:0}
+.ulinks a{display:flex;align-items:center;gap:10px;min-height:64px;padding:12px 16px;border-radius:18px;background:var(--card);border:3px solid var(--line);text-decoration:none;font-weight:800;line-height:1.25}
+.ulinks a:hover{border-color:#4fb3ff;transform:translateY(-2px)}
+.ulinks b{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:14px}
+@media(max-width:860px){.hd .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.hcard{grid-template-columns:1fr}.hcard img{width:100%;height:260px}.ulinks{grid-template-columns:1fr}}
+</style>
+<section class="hd">
+ <div class="wrap">
+  <div class="hcard" id="headCard"></div>
+  <div class="ulinks">
+   <h2>Пайдалы сілтемелер</h2>
+   <a href="https://egov.kz"><b style="background:#1e7fd0">eGov</b>Электрондық үкімет</a>
+   <a href="https://eotinish.kz"><b style="background:#2fbf63">e-Ö</b>e-Otinish – өтініш беру</a>
+   <a href="https://www.akorda.kz"><b style="background:#8a5cf6">ҚР</b>ҚР Президентінің сайты</a>
+   <a href="https://www.gov.kz/memleket/entities/edu"><b style="background:#ff9a3d">ОАМ</b>ҚР Оқу-ағарту министрлігі</a>
+  </div>
+ </div>
+</section>
+
+<style>
+.gal{padding:64px 0}
+.gal>.wrap>p{color:var(--soft);max-width:44em}
+</style>
+<section class="gal">
+ <div class="wrap">
+  <h2>Бізбен бірге өткен қуанышты сәттер</h2>
+  <p>Балабақшамыздың күнделікті өмірінен, мерекелер мен шығармашылық жобаларынан жиналған көріністер. Әрбір сурет – балаларымыздың бақытты сәттері мен отбасы мен тәрбиешілеріміздің шынайы эмоцияларын бейнелейді.</p>
+  <div class="photos" id="homeGal"></div>
+  <button class="btn" id="more" style="margin-top:18px">Тағы көрсету</button>
+ </div>
+</section>
+</div>
+
+<style>
+
+.ptop{background:#1668b0;color:#fff;padding:16px 0 0;position:relative;overflow:hidden}
+.ptop .wrap{position:relative;z-index:1;padding-bottom:8px;max-width:1480px}
+.ptop .wave{margin-top:-4px;position:relative;z-index:1;height:26px}
+.crumbs{font-size:13px;opacity:.92;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs a{color:#fff}
+.ptop h1{font-size:clamp(22px,2.8vw,32px);color:#fff;margin:0;text-shadow:0 2px 4px #0005}
+.pbody{max-width:1480px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px;padding-block:24px 70px}
+.side{align-self:start;position:sticky;top:90px;background:var(--card);border:3px dashed #ffc83d;border-radius:26px;padding:12px;max-height:calc(100vh - 110px);overflow:auto}
+.side b{display:block;padding:6px 10px 10px;font-size:14px;color:var(--soft)}
+.side a{display:block;padding:7px 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;line-height:1.3}
+.side a:hover{background:light-dark(#eef6ff,#1f3654)}
+.side a.on{background:var(--coral);color:#fff;box-shadow:0 4px 0 #d94a38}
+.pbody.solo{grid-template-columns:1fr}.pbody.solo .content{max-width:1000px}
+.content>p{color:var(--soft);max-width:60em;font-size:18px}
+.content h2{font-size:25px;margin-top:1.4em;display:flex;align-items:center;gap:10px}
+.content h2::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--coral);box-shadow:22px 0 0 var(--sun),44px 0 0 var(--green);margin-right:48px;flex:none}
+.photos{columns:3 300px;column-gap:20px;margin:22px 0}
+.photos button{display:block;width:100%;padding:4px;margin:0 0 16px;border:3px solid #f5b81c;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#fff;box-shadow:0 6px 16px #0002;break-inside:avoid;transition:transform .2s}
+.photos button:hover{transform:scale(1.03)}
+.photos img{width:100%;height:auto;display:block;border-radius:10px}
+.staff{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin:16px 0}
+.staff div{background:var(--card);border:6px solid #fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #4fb3ff55}
+.staff div:nth-child(4n+2){box-shadow:0 8px 0 #ff5fa255}.staff div:nth-child(4n+3){box-shadow:0 8px 0 #ffc83d88}.staff div:nth-child(4n){box-shadow:0 8px 0 #2fbf6355}
+.staff img{border-radius:18px}
+.staff img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;background:var(--line)}
+.staff b{display:block;padding:14px 16px 4px;line-height:1.25;font-size:19px}
+.staff span{display:block;padding:0 16px 16px;color:var(--coral);font-weight:700;font-size:17px}
+.docs{display:grid;gap:12px;margin:16px 0}
+.doc{border-left:10px solid #4fb3ff !important;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 16px}
+.doc img{width:96px;height:128px;object-fit:cover;object-position:top;border-radius:6px;border:1px solid var(--line)}
+.doc b{display:block;line-height:1.3;font-size:19px}
+.doc small{color:var(--soft)}
+@media(max-width:560px){.doc{grid-template-columns:60px 1fr}.doc img{width:60px;height:80px}.doc .btn{grid-column:1/-1;justify-content:center}}
+.links{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.links a{font-size:18px;display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;font-weight:700;line-height:1.35}
+.links a:hover{border-color:var(--sky)}
+.links a svg{flex:none;width:30px;height:36px}
+.links a::after{content:"↗";margin-left:auto;color:var(--sky)}
+video{width:100%;max-width:420px;border-radius:18px;background:#000;margin:16px 0}
+.rc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:var(--card);border:4px solid #4fb3ff;border-radius:24px;margin:18px 0;overflow:hidden}
+.rc .rl{padding:22px;font-weight:700;line-height:1.5;border-right:4px dashed #ffc83d}
+.rc .rr{padding:22px;display:grid;gap:12px;align-content:start}
+.rc .rr p{margin:0;color:var(--soft);font-weight:600}
+.rc.one{grid-template-columns:1fr}.rc.one h3{padding:22px 22px 0;margin:0;font-size:19px}
+.pill{display:block;text-align:center;background:#2fbf63;color:#fff;font-weight:800;text-decoration:none;padding:13px 18px;border-radius:999px;box-shadow:0 5px 0 #1f9e4f;line-height:1.3}
+.pill:hover{transform:translateY(-2px)}
+.rh{font-size:28px!important;color:#1f9e4f}.rh::before{display:none!important}
+@media(max-width:760px){.rc{grid-template-columns:1fr}.rc .rl{border-right:0;border-bottom:4px dashed #ffc83d}}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:16px 0}.cards3 div{background:var(--card);border-radius:22px;padding:20px;box-shadow:0 6px 0 #0001}.cards3 h3{font-size:20px}.cards3 p{margin:0;color:var(--soft)}
+.info{display:grid;grid-template-columns:auto 1fr;gap:12px 22px;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px;margin:10px 0}
+.info dt{font-weight:800;color:var(--sky)}.info dd{margin:0}
+.note{font-size:14px;color:var(--soft)}
+.empty{color:var(--soft);background:var(--card);border:2px dashed var(--line);border-radius:18px;padding:24px}
+@media(max-width:900px){.pbody{grid-template-columns:1fr}.side{position:static;order:2;max-height:none}}
+@media(max-width:560px){.info{grid-template-columns:1fr;gap:2px}.info dd{margin-bottom:10px}}
+</style>
+<div id="pageView" hidden>
+ <section class="ptop"><div class="wrap"><div class="crumbs" id="crumbs"></div><h1 id="ptitle"></h1></div><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0V60H0z" fill="var(--bg)"/></svg></section>
+ <div class="wrap pbody"><aside class="side" id="side"></aside><div class="content" id="content"></div></div>
+</div>
+
+<style>
+.contact{background:#2fbf63;color:#fff;padding:20px 0 50px}
+.contact .wrap>div{background:#ffffff26;border-radius:22px;padding:18px}
+.hills{display:block;width:100%;height:70px;background:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.contact h3{color:#fff6c9;font-size:15px;margin:0 0 6px}
+.contact p{margin:0}
+footer{background:#1f9e4f;color:#eafff0;padding:20px 0;font-size:14px}
+</style>
+<svg class="hills" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V40Q200 0 420 35T860 30t580 10v30z" fill="#2fbf63"/></svg>
+<section class="contact">
+ <div class="wrap">
+  <div><h3>Мекенжай</h3><p>Түркістан облысы, Отырар ауданы, Арыс ауылы, Парасат көшесі №1</p></div>
+  <div><h3>Телефон</h3><p><a href="tel:+77778865757">8 777 886 57 57</a></p></div>
+  <div><h3>Электронды пошта</h3><p><a href="mailto:bbibiazhar@mail.ru">bbibiazhar@mail.ru</a></p></div>
+  <div><h3>Шұғыл қызметтер</h3><p>101 – өрт сөндіру · 102 – полиция · 103 – жедел жәрдем · 104 – газ қызметі · 112 – құтқару</p></div>
+ </div>
+</section>
+<footer><div class="wrap">© «Бибі-Ажар» бөбекжай-балабақшасы ЖШС, 2016–2026</div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:50;background:#000d;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:16px}
+#lb[hidden]{display:none}
+#lb img{max-width:100%;max-height:86vh;margin:auto;border-radius:10px}
+#lb button{width:52px;height:52px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:26px;cursor:pointer}
+#lbX{position:absolute;top:14px;right:14px}
+#lbN{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
+#dv{position:fixed;inset:0;z-index:50;background:#0e1a2bf2;overflow:auto;padding:70px 16px 40px}
+#dv[hidden]{display:none}
+#dv .top{position:fixed;top:0;left:0;right:0;display:flex;gap:12px;align-items:center;padding:10px 16px;background:var(--sky);color:#fff;font-weight:800}
+#dv .top span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#dv .top button{width:44px;height:44px;border-radius:50%;border:0;background:#ffffff33;color:#fff;font-size:22px;cursor:pointer;flex:none}
+#dv img{width:100%;max-width:900px;margin:0 auto 14px;background:#fff;border-radius:4px}
+</style>
+<div id="lb" hidden role="dialog" aria-label="Сурет"><button id="lbP" aria-label="Алдыңғы">‹</button><img id="lbI" alt=""><button id="lbF" aria-label="Келесі">›</button><button id="lbX" aria-label="Жабу">✕</button><div id="lbN"></div></div>
+<div id="dv" hidden role="dialog" aria-label="Құжат"><div class="top"><span id="dvT"></span><button id="dvX" aria-label="Жабу">✕</button></div><div id="dvB"></div></div>
+
+<script>
+const DATA={"P": {"about": {"t": "Балабақша туралы", "img": [], "docs": [], "p": ["Түркістан облысы, Отырар ауданы, Арыс ауылында, Парасат көшесі №1 ғимаратта орналасқан «Бибі-Ажар» бөбекжай-балабақшасы ЖШС мекемесінің ғимараты туралы мәліметі төмендегідей:", "Балабақша ғимараты ыңғайластырылған 2 қабатты заман талабына сай салынған мекеме. Балабақшаның негізгі жобалық қуаты 50 орынға, 2 топқа арналған, 2 топтың сыртта 2 ойын алаңы бар.", "Балабақша 2016 жылы қолданысқа берілген, ал қазіргі таңда 50 баланы қамтып, 2 (екі) топ жұмыс жасайды. Балабақшада балалардың қауіпсіздігін қамтамасыз ету мақсатында, ішкі және сыртқы бейне бақылау жүйесі орнатылған, атап айтқанда 6 нүкте ішке, 2 нүкте сыртқа орнатылған, сонымен қатар FACE ID жүйесі орнатылған. Компьютер саны 4, бар.", "Балабақшада медицина бөлмесі, 2-топқа арналған 2 ойын бөлмесі және жатын бөлмесі-2, әдіскер-психолог кабинеті-1, медбике бөлмесі-2, кір жуатын бөлмесі-1, асхана, 2 топтың жеке-жеке жуынатын бөлмелер, әжетханалар іште орналасқан. Балабақшаның жылу жүйесі пеш арқылы табиғи газбен жылытылады. Су, электр жүйесі орталықтандырылған.", "Қазақстан Республикасы Білім және ғылым министрінің 2016 жылғы 22 қаңтардағы №70 бұйрығының «Мектепке дейінгі, орта білім беру ұйымдарын, сондай-ақ арнаулы білім беру ұйымдарын құралдармен және жиһаздармен жабдықтау нормаларына» сәйкес. Қызметкерлер саны 17, оның педагог саны – 6, меңгеруші, саз жетекші- 1, әдіскер-психолог-1, тәрбиеші – 4,"]}, "bin": {"t": "БСН және мекеме жарғысы", "img": ["img/c58e70bedb5c.jpg", "img/47be640e24a5.jpg", "img/8d387490e725.jpg", "img/2b31b7e1b9dc.jpg", "img/1e77d9649bdb.jpg", "img/2b38d0192a2f.jpg", "img/396df6f9bd9d.jpg", "img/a7cf8ada7975.jpg", "img/3167c762174a.jpg", "img/008b29c2949e.jpg", "img/9ab2dc450ae2.jpg", "img/99e7766e6947.jpg", "img/3738405d2140.jpg", "img/a65bbb4d6889.jpg"], "docs": [{"t": "БСН және мекеме жарғысы", "d": "docs2", "p": ["dd2709fd5998-1.jpg", "dd2709fd5998-2.jpg", "dd2709fd5998-3.jpg", "dd2709fd5998-4.jpg"], "n": 14}], "p": []}, "license": {"t": "Лицензиялар", "img": ["img/03484ddb29c5.jpg", "img/4584b3cafa2e.jpg", "img/94577cd4407c.jpg", "img/334f4b4390f9.jpg"], "docs": [{"t": "Лицензия", "d": "docs2", "p": ["9ec9549940b2-1.jpg"], "n": 4}], "p": []}, "staff": {"t": "Балабақша ұжымы", "img": [], "docs": [], "staff": [["Аманбаева Динара Маратовна", "Меңгеруші", "img/553a819926c5.jpg"], ["Мауленкулова Асел Темирхановна", "Әдіскер, психолог", "img/3b93e5033b0d.jpg"], ["Бексултан Шарипа Макашовна", "Есепші", "img/2b340e4dac70.jpg"], ["Тоққожа Гүлжагат Құлмаханқызы", "Шаруашылық меңгерушісі", "img/96b5f9dce6e3.jpg"], ["Мырзахмет Айдана Бақытжанқызы", "Медбике", "img/6316b3d35417.jpg"], ["Әуелбекова Мереке Әбдімүтәліпқызы", "Тәрбиеші", "img/5ef355edd245.jpg"], ["Алтаеева Индира Сагимбековна", "Тәрбиеші", "img/f35a0741570d.jpg"], ["Нәзір Ғалия Патшаханқызы", "Аспазшы", "img/248e56287a26.jpg"], ["Бейсенбай Күмісай", "Тәрбиеші", "img/79f87b23e888.jpg"], ["Зұлпыхарқызы Айдана", "Тәрбиеші", "img/9184ad3f8d86.jpg"], ["Искакова Жаудир Арзаметовна", "Тәрбиешінің көмекшісі", "img/ec34fcf27bc0.jpg"], ["Избасарова Улдархан Калмуратовна", "Тәрбиешінің көмекшісі", "img/5528498f16be.jpg"]], "p": []}, "kids": {"t": "Балалар жетістіктері", "img": ["img/2b5651887064.jpg", "img/2daa507d87d7.jpg", "img/394d0430ce95.jpg", "img/9508010b7dbd.jpg", "img/a37fe9f8cd0c.jpg", "img/aabbb2999ef1.jpg", "img/bf57882945be.jpg", "img/a6bb506b39bf.jpg", "img/aa1a20daff7c.jpg", "img/a943102115cb.jpg", "img/6f518c6fb4d5.jpg", "img/badcf626b04f.jpg", "img/e9b5c3735622.jpg", "img/ccf144336917.jpg", "img/ec00489f6643.jpg", "img/0074811fc1f3.jpg", "img/5bb1e8deee49.jpg", "img/90edf0e8ca52.jpg", "img/29b7870d70e4.jpg", "img/5e48366a4236.jpg", "img/22d78d17fe63.jpg", "img/e00de7cb2be6.jpg", "img/7273336942fd.jpg", "img/78031219f74e.jpg", "img/353d5e2aea95.jpg", "img/7a74128704bb.jpg", "img/512906ba55fd.jpg", "img/81d3c2f75141.jpg", "img/6977a918b4c2.jpg", "img/252488f942cf.jpg", "img/bddfac1a76d6.jpg", "img/2479f6bc2d6f.jpg", "img/bd97146210b9.jpg", "img/c00e6c840410.jpg", "img/f34c0396c401.jpg", "img/1fa1a44209c2.jpg", "img/f45c2231f6ce.jpg", "img/77447648e5e4.jpg", "img/6173fb50a252.jpg", "img/8f58e5bf0c3b.jpg"], "docs": [], "p": []}, "teachers": {"t": "Педагогтар жетістіктері", "img": ["img/5ac53b0eb5ba.jpg", "img/ecd256ff2509.jpg", "img/c0bedd5c7548.jpg", "img/0c0384c99edc.jpg", "img/aa3dc340659b.jpg", "img/7fd5b0b0dc23.jpg", "img/aed4c6d839b7.jpg", "img/12b432efb841.jpg", "img/521eb2c270ca.jpg", "img/e0afb6fe100a.jpg", "img/8fd70b67fd21.jpg", "img/c395dcde94ec.jpg", "img/63a6d36be3e5.jpg", "img/9a3330da63c4.jpg", "img/07a0fd4769a2.jpg", "img/bf42783d2c7b.jpg", "img/a34bc5efd257.jpg", "img/7847026e6295.jpg", "img/cea2eaa4020c.jpg", "img/f7ec96d0eec8.jpg", "img/d10dab28c5d5.jpg", "img/cfc4ee917890.jpg", "img/279a0be4a8e8.jpg", "img/c164f35162d9.jpg", "img/e22030bd0e2e.jpg", "img/53c4f71b9d2f.jpg", "img/3a13cbfe73c8.jpg", "img/70fb734ac50a.jpg", "img/e17a4ab34703.jpg", "img/b5b1ff82ad7d.jpg", "img/749f3057ba7f.jpg", "img/c89ec98624b8.jpg", "img/916783371e63.jpg", "img/8646d50a51db.jpg", "img/d006f54197ea.jpg", "img/59cc2cee9333.jpg", "img/7adb938d83e3.jpg", "img/1df2e0c54e28.jpg", "img/a59206ff78d2.jpg", "img/752a9938e23e.jpg", "img/b7270035ce27.jpg"], "docs": [], "p": []}, "qual": {"t": "Педагогтардың біліктілік арттыруы", "img": ["img/3f39c7cb35f8.jpg", "img/b3cda50fbf47.jpg", "img/2bbe3f19fb83.jpg", "img/2a3dae914f4a.jpg", "img/c9580ce76136.jpg", "img/462079b57e49.jpg", "img/238b7051ef63.jpg", "img/c84d42006503.jpg", "img/15828d9011a9.jpg", "img/ee0e2f772dad.jpg", "img/56fd6ca594d6.jpg", "img/fcd272ffd82b.jpg", "img/74cf4d86ffe8.jpg", "img/5ae30b350ad2.jpg", "img/7452ff553772.jpg", "img/4362e64ad02c.jpg", "img/d4d25e0302bc.jpg", "img/6d2bd7e9f3a3.jpg", "img/f6eefce9b21e.jpg", "img/fbb3bd2391f9.jpg", "img/475e8f5544ea.jpg"], "docs": [], "p": []}, "press": {"t": "Мақала, газет, журналдар", "img": ["img/98fdd4252b97.jpg", "img/cb24b6c10f41.jpg", "img/d646b3f19a3a.jpg", "img/cae7a9d1d08c.jpg", "img/7040e000db83.jpg", "img/45678dc98b1f.jpg", "img/54e9bdaec722.jpg", "img/e4e37337f957.jpg", "img/b7ec4fbb2a45.jpg"], "docs": [], "p": []}, "council": {"t": "Қамқоршылық кеңес", "img": ["img/2fa898648441.jpg", "img/5eb624650b29.jpg", "img/03ed27a3fd76.jpg", "img/b3daf365979e.jpg", "img/02748b701a66.jpg"], "docs": [], "p": []}, "contacts": {"t": "Байланыс ақпараттары", "img": [], "docs": [], "p": []}, "ethics": {"t": "Әдеп кеңесі", "img": ["img/71ab5a07b8c3.jpg", "img/e29f9a4919c9.jpg", "img/ce9344500095.jpg", "img/df52223688fc.jpg", "img/bacf105de3fb.jpg", "img/f9e266bd903c.jpg", "img/ee2be1837594.jpg"], "docs": [], "p": []}, "schedule": {"t": "Күн тәртібі, оқу іс-әрекет кестесі", "img": ["img/4f35ac688ed3.jpg", "img/f49529b7d3b6.jpg", "img/45f25ecbd1cb.jpg", "img/0bc069fa0392.jpg", "img/6b7da4e201b0.jpg", "img/3bdb5108d570.jpg", "img/48089cd8f38b.jpg", "img/76f27b891628.jpg", "img/4a09c3f592e2.jpg"], "docs": [], "p": []}, "matinee": {"t": "Ертеңгіліктер", "img": ["img/32a6564ff225.jpg", "img/0215100a0e5b.jpg", "img/5661346d3a3f.jpg", "img/1901a1065b72.jpg", "img/9929f8487260.jpg", "img/c5ffc2c73040.jpg", "img/87e764670df8.jpg", "img/1878836edb38.jpg", "img/7fe6184b8f07.jpg", "img/4a68139d0285.jpg", "img/8d2e4d2083f8.jpg", "img/82b6336795c6.jpg", "img/7f5b67b9a423.jpg", "img/54533979a9ad.jpg", "img/94460298b7b3.jpg", "img/71dd0247a524.jpg", "img/cc58326bc7b4.jpg", "img/bfcd7c0eddbe.jpg", "img/de4217543d33.jpg", "img/cfae58aaafed.jpg", "img/74d379afd5f3.jpg", "img/24ccee641f29.jpg", "img/a13d324b7174.jpg", "img/c7bdbe7974b9.jpg", "img/39408a3efdac.jpg", "img/e1c3a9730bae.jpg", "img/549b485e46cc.jpg", "img/4dc5da117b19.jpg", "img/ca7cc2e8bd60.jpg", "img/e90c9b5abf60.jpg", "img/effed3ad9095.jpg", "img/e33b76128dbb.jpg", "img/2073346be15d.jpg", "img/c807d61082fe.jpg", "img/3860dbf94a2e.jpg", "img/081b9654de0a.jpg", "img/13c15978a8fa.jpg", "img/3f1490564647.jpg", "img/b8b75f3714eb.jpg", "img/faa9fdfdea9b.jpg", "img/6fb59e2fcc28.jpg", "img/1b75d52c8047.jpg", "img/6e0af3cd0b43.jpg", "img/6c043cae5af0.jpg", "img/38aef89c5075.jpg", "img/ed4f680f31ad.jpg", "img/cab5392ef837.jpg", "img/7d9502a74616.jpg", "img/3473ce0b867e.jpg", "img/20fa81809fcd.jpg", "img/c6a634480525.jpg", "img/2732828d57fc.jpg", "img/e5b1b3c13b4a.jpg", "img/4b8ce6512f98.jpg"], "docs": [{"t": "Ертеңгіліктер", "d": "docs2", "p": ["38f0560a7ac6-1.jpg", "38f0560a7ac6-2.jpg", "38f0560a7ac6-3.jpg", "38f0560a7ac6-4.jpg", "38f0560a7ac6-5.jpg", "38f0560a7ac6-6.jpg", "38f0560a7ac6-7.jpg", "38f0560a7ac6-8.jpg", "38f0560a7ac6-9.jpg", "38f0560a7ac6-10.jpg", "38f0560a7ac6-11.jpg", "38f0560a7ac6-12.jpg", "38f0560a7ac6-13.jpg", "38f0560a7ac6-14.jpg"], "n": 55}], "p": []}, "school": {"t": "Балабақша мен мектеп арасындағы сабақтастық", "img": ["img/d3f47ebbe267.jpg", "img/0bd23ae2b7ce.jpg", "img/26b012ba20d2.jpg", "img/0beb083cea64.jpg", "img/a12c41ec1bd8.jpg", "img/3a8dfecf9066.jpg", "img/39b3377c1d53.jpg", "img/4260ceb0fac9.jpg", "img/eacff4b18aaa.jpg"], "docs": [], "p": ["БАЛАБАҚША МЕН МЕКТЕП АРАСЫНДАҒЫ ӨЗАРА САБАҚТАСТЫҚ"]}, "tarbie": {"t": "«Біртұтас тәрбие» бағдарламасы", "img": ["img/df12c1a92c1f.jpg", "img/67322037af13.jpg", "img/5f69786edf41.jpg", "img/fceec86d8041.jpg", "img/63c49ecb2613.jpg", "img/3ecf4c0a64b0.jpg", "img/aef33910d28f.jpg", "img/f1fe4382bc39.jpg", "img/e34d4c158abb.jpg", "img/d90138278476.jpg", "img/644285ac34d8.jpg", "img/6a18149f3d76.jpg"], "docs": [{"t": "2024-2025 ож Біртұтас тәрбие", "d": "docs2", "p": ["ea3269a086f3-1.jpg", "ea3269a086f3-2.jpg", "ea3269a086f3-3.jpg"], "n": 9}], "video": "vid/tarbie.mp4", "p": ["\"БІРТҰТАС ТӘРБИЕ\" БАҒДАРЛАМАСЫ"]}, "open": {"t": "Ашық ұйымдастырылған іс-әрекет", "img": ["img/e281f25f4e92.jpg", "img/fef10c9ac7d9.jpg", "img/7743476ec2ec.jpg", "img/187f33415861.jpg", "img/c43974762d1d.jpg", "img/79bdffb5da35.jpg", "img/48dd41131389.jpg", "img/4aea39a5124b.jpg", "img/a76c876bfb2a.jpg", "img/f201c29ea202.jpg", "img/3a4a1e2e9110.jpg", "img/0c051ce06608.jpg", "img/111d00767ae9.jpg", "img/9422f4117858.jpg", "img/e22bbc9d4717.jpg", "img/0610075e3f94.jpg"], "docs": [], "p": []}, "self": {"t": "Өзін-өзі бағалау", "img": [], "docs": [{"t": "5. Техникалық түгендеу іс-қағазы", "d": "docs2", "p": ["56d185bdb686-1.jpg", "56d185bdb686-2.jpg", "56d185bdb686-3.jpg"], "n": 10}, {"t": "6. Санитарлық-эпидемологиялық1", "d": "docs2", "p": ["355b559bde07-1.jpg"], "n": 4}], "links": [["Өзін өзі бағалау қорытындысы", "https://drive.google.com/file/d/1DHmLgd7hkkEWtAjrTtKjBs86Yt23tQaS/view?usp=drive_link"], ["БСН және мекеме жарғысы", "https://drive.google.com/file/d/1y3oKf70ZpWDNx6A6jpuzttJ3ugcUQR3N/view?usp=drive_link"], ["Басшылық тағайындау бұйрығы", "https://drive.google.com/file/d/1QcSMf-IWFW7H87xiRjfOqf_0ZV111h41/view?usp=drive_link"], ["Қызметтің басталғаны туралы хабарлама және медициналық қызмет лицензиясы", "https://drive.google.com/file/d/1n-lu0zom7yBy7hcNSEg_e2QoowvVDp-P/view?usp=drive_link"], ["Штаттық кесте", "https://drive.google.com/file/d/1VClS2vGtxyE4cYB5P07rrMePhqMjQ8u5/view?usp=drive_link"], ["Өрт қауыпсіздігінің қортындысы", "https://drive.google.com/file/d/1ruXVhPOXMR8vHrMPGaYpYT8efDDuRmIs/view?usp=drive_link"], ["Ойыншықтар сертификаты", "https://drive.google.com/file/d/1XzjI-B7LAaU3ksJf9pBBDr5Kvge2jxfp/view?usp=drive_link"], ["Тәрбиленуші заңды өкілмен балабақша арасындағы келісім шарт үлгісі және келісім шарттарды тіркеу туралы", "https://drive.google.com/file/d/1BnplsmZNXe722Xvp4ZZPEvcYL8AoNNSA/view?usp=drivesdk"], ["Тәрбиеленушілердің бұйрықтарын қабылдау және шығару", "https://drive.google.com/file/d/1a69ftbVEMLjNvuab25f5BWzJm6ChalnA/view?usp=drive_link"], ["Тәрбиеленушілердің бір жас тобынан басқасына ауыстыру", "https://drive.google.com/file/d/1q4dMbwdQL63XYOCPgYdkTdVcE3TLXcWt/view?usp=drive_link"], ["Педагог кадырлармен жасақталғандығы туралы мәлімет (2-қосымша)", "https://drive.google.com/file/d/1Be9mGc9Y7lBE8bPSbS20wCWVt5a36JUs/view?usp=drivesdk"], ["Педагогтың диплом және қайта даярлау дипломдары", "https://drive.google.com/file/d/1wDq0eeoBXQIq1XEDf6ElqG9T9Z3yq--K/view?usp=drive_link"], ["Педагогтың біліктілік санаты бұйрықтары және куәліктері", "https://drive.google.com/file/d/1DU7e6sotoJEB24D1b5MKzWl5ZsHYnScS/view?usp=sharing"], ["Педагог біліктілік арттыру Серитификат", "https://drive.google.com/file/d/163BUhx2yQVi4An8nio1ZH6UuLRfv7DW-/view?usp=drive_link"], ["Балабақша педагогтардың жетістіктері", "https://drive.google.com/file/d/1voS-QMm4vW1eQhcxt4NJcxmpcU59sOj_/view?usp=drive_link"], ["Балабақша тәрбилегушілердің жетістіктері", "https://drive.google.com/file/d/1udmAIRSgyvbTLynY1PGmN8RAl3ol4xLI/view?usp=drive_link"], ["Педагогтардың медициналық кітапшаларының көшірме үзіндісі", "https://drive.google.com/file/d/1bVJvrPi4WT_1CZP-KHE32hcpknVeR2I1/view?usp=drive_link"], ["2022-2023 ож тәрбиленушілердің контингентінің құрамы (3 қосымша)", "https://drive.google.com/file/d/1_BHZHzMUzaUY4LO_3AwYfof9wY4H_mZw/view?usp=drive_link"], ["2023-2024 ож тәрбиленушілердің контингентінің құрамы (3 қосымша)", "https://drive.google.com/file/d/1XXOxW1UXQMyD6WEyo8owAWPbMpIlXBlv/view?usp=drive_link"], ["2024-2025 ож тәрбиленушілердің контингентінің құрамы (3 қосымша)", "https://drive.google.com/file/d/1j7FCm-1aAt5NU1t2H744Amfwd2B2d7z9/view?usp=drive_link"], ["Мектепке дейінгі білім беру ұйымдарын жабдықтармен және жиhазбен қамтамасыз ету туралы мәлімет ( 4 қосымша", "https://drive.google.com/file/d/1Sm9ZT6SfNXD9agDGLZbIN0ktCSOH2Ca5/view?usp=drive_link"], ["Мектепке-дейінгі-ұйымдар-үшін-оқу-әдістемелік-кешендердің-болуы-туралы-мәліметтер-5-қосымша", "https://drive.google.com/file/d/1Cl7J6hznpGtKGSv0nATK3q8SFCaIAtfq/view?usp=drive_link"], ["2022-2023 ож Үлгілік оқу жоспары", "https://drive.google.com/file/d/1AwD7v0NP-q1b4iOLrbinHsBM68JFONz4/view?usp=drive_link"], ["2023-2024 ож Үлгілі оқу жоспары", "https://drive.google.com/file/d/18Bv3gGpJ9Wtan1F5Kn9o3zWQ9bZYukaq/view?usp=drive_link"], ["2024-2025 Үлгілі оқу жоспары", "https://drive.google.com/file/d/15y8yRmRpvLv45-byn3TlBFo8MprfgFhe/view?usp=drive_link"], ["2022-2023 ож Ұйымдастырылған іс-әрекет кестесі", "https://drive.google.com/file/d/15y8yRmRpvLv45-byn3TlBFo8MprfgFhe/view?usp=drive_link"], ["2023-2024 ож Ұйымдастырылған іс-әрекет кестесі", "https://drive.google.com/file/d/1I3MS2mSby1jUgiEaoBDmfZFjKDq-PwJq/view?usp=drive_link"], ["2024-2025 ож Ұйымдастырылған іс-әрекет кестесі", "https://drive.google.com/file/d/1Qz7sRQ9kzwJGjYIkL4H9ip_Ys2fmisSw/view?usp=drive_link"], ["2022-2023 ож Күн тәртібі", "https://drive.google.com/file/d/1ZW0D9MBD0iIubPRQ2GGQLYFIatBHr22P/view?usp=drive_link"], ["2023-2024 ож Күн тәртібі", "https://drive.google.com/file/d/1n3OLgmvECLrUifOaH29l5xxjgxlSqYAL/view?usp=drive_link"], ["2024-2025 ож Күн тәртібі", "https://drive.google.com/file/d/14BHTP9pvF-UI5JKEBIruPpw4L2fhSuxC/view?usp=drive_link"], ["2022-2023 ож Педагог-психологтың жылдық жоспар", "https://drive.google.com/file/d/1Uxi8LuwMk-SdB5yK1cYEZhuWl3SDlW21/view?usp=drive_link"], ["2023- 2024 ож Педагог-психологтың жылдық жоспар", "https://drive.google.com/file/d/1QF2NJsTB19VIIDVSEzt9jDmN3kHk3XGi/view?usp=drive_link"], ["2024- 2025 ож Педагог-психологтың жылдық жоспар", "https://drive.google.com/file/d/1rDiCymUnFs3wmE5fItS-_tuTHjBE6VjL/view?usp=drive_link"], ["2022-2023 ож Мейірбекенің жылдық жоспары", "https://drive.google.com/file/d/1R5Bb_L5BKqV0nburyDOA3VGoQ3r5awZG/view?usp=drive_link"], ["2023-2024 ож Мейірбекенің жылдық жоспары", "https://drive.google.com/file/d/1FtRmFpY0RNIIi_xL0wb3ukTLwi24n7n8/view?usp=drive_link"], ["2024-2025 ож Мейірбекенің жылдық жоспары", "https://drive.google.com/file/d/17ons2AYesgWF3fyLbY7vs4aGGGS1gLut/view?usp=drive_link"], ["2022-2023 ож Педагогикалық кеңестің хаттамасы", "https://drive.google.com/file/d/1VCHS1UY10fBe4RvsP1ls0cMB0yqYE_gN/view?usp=drive_link"], ["2023-2024 ож Педагогикалық кеңестің хаттамасы", "https://drive.google.com/file/d/1jAcNDUEjM3YxZQwCmaS1DaJWhj4ZDG7e/view?usp=drive_link"], ["2024-2025 ож Педагогикалық кеңестің хаттамасы", "https://drive.google.com/file/d/1wB9qTFX60frTE5eyviOd28gO5e3zuAz8/view?usp=drive_link"], ["2022-2023 ож Өндірістік кенес хаттамасы", "https://drive.google.com/file/d/1xrUsWAmDEEdndB-FkIhFBM1qJuM18XB1/view?usp=drive_link"], ["2023-2024 ож Өндірістік кеңес хаттамасы", "https://drive.google.com/file/d/1NhOaqm22pcN7cHj5hweSjYaJcjQLkiVN/view?usp=drive_link"], ["2024-2025 ож Өндірістік кеңес хаттамасы", "https://drive.google.com/file/d/1sVL4W1rx_2suwG94zWCA8guA35dLGjO-/view?usp=drive_link"], ["2022-2023 ож Меңгеруші жанындағы кеңес хаттамасы", "https://drive.google.com/file/d/138OfQQBn3O7IT8tH1jbky3W-BFnsFU3i/view?usp=drive_link"], ["2023-2024 ож Меңгеруші жанындағы кеңес хаттамасы", "https://drive.google.com/file/d/1H39H0GuxlgOFI3xxf_Kc2UJyrINWmzBT/view?usp=drive_link"], ["2024-2025 ож Меңгеруші жанындағы кеңес хаттамасы", "https://drive.google.com/file/d/1lFt5I1PYM-xt2Ge-x8vHqMwd2qWmRAuj/view?usp=drive_link"], ["2022-2023 ож Топтар бойынша баланың жеке даму картасы", "https://drive.google.com/file/d/1yqS0hQjqI0TpZL_T9-8mUmPQCUJQ81w6/view?usp=drive_link"], ["2023-2024 ож Топтар бойынша баланың жеке даму картасы", "https://drive.google.com/file/d/1UaSkE-LQgXGSPcJgk7HNCfK05gTwBkzz/view?usp=drive_link"], ["2024-2025 ож Топтар бойынша баланың жеке даму картасы", "https://drive.google.com/file/d/1L1m6iEqy6mf8QJaerr-U5iywfgW3FIqu/view?usp=drive_link"], ["2022-2023 ож Топтар бойынша бастапқы, аралық, қортынды мониторингтері және әдіскер есебі", "https://drive.google.com/drive/folders/18YRXt63rVSEPE_29igXv5jswc4XsC7AU?usp=drive_link"], ["2023-2024 ож Топтар бойынша бастапқы, аралық, қортынды мониторингтері және әдіскер есебі", "https://drive.google.com/drive/folders/16SISjOF1yizgKbcZ8t7agTu-qSYezv-O?usp=sharing"], ["2024-2025 ож Топтар бойынша бастапқы, аралық, қортынды мониторингтері және әдіскер есебі", "https://drive.google.com/drive/folders/1X88uMXQlk6UB7g275QLVcHu8JNwRzBQV?usp=sharing"], ["2022-2023 ож Жазғы сауықтыру құжаттары", "https://drive.google.com/file/d/17vl8-fOr4wJA2fZJGIFyqE6F-S4dInSH/view?usp=drive_link"], ["2023-2024 ож Жазғы сауықтыру құжаттары", "https://drive.google.com/file/d/1x7d1cX6wR3CCxZpOPoC52J6MZpIP6cdl/view?usp=drive_link"], ["2022-2023 оқу жылына жылдық жоспар", "https://drive.google.com/file/d/1pB6-kC3UjlWt-Sf2JliWV6SywLTuBNHk/view?usp=drive_link"], ["2023-2024 оқу жылына жылдық жоспар", "https://drive.google.com/file/d/1BrJQCuBolVMtLZbMh8QaocJ29Qtp3XTB/view?usp=drive_link"], ["2024-2025 оқу жылына жылдық жоспар", "https://drive.google.com/file/d/1339NQsWX_Gg7BoSb71U0AhSZCmBv33sc/view?usp=drive_link"], ["2022-2023 ож Ертөстік ересек топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/1czbmhhMYFT2AvwsH5u3mQiGDRo9Io4Nf/view?usp=drive_link"], ["2023-2024ож Ертөстік ересек топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/1EJMW5ulyev6anihYxS_8gJz_pb013oqb/view?usp=drive_link"], ["2024-2025 ож Ертөстік ересек топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/1VsDI_3TmQvRkeCUZFaeeARV-kSeiEN5j/view?usp=drive_link"], ["2022-2023 ож Алтын сақа ортаңғы топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/10k2TJsMMIpfEb6LBDCnucN9bPx5sPU9Z/view?usp=drive_link"], ["2023-2024 ож Алтын сақа ортаңғы топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/1-iV4vaVk3Q__3OLI6XrUoonBx8DE9DcH/view?usp=drive_link"], ["2024-2025 ож Алтын сақа ортаңғы топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/1uR4tnlDppUU7ocOp1G58qKbbnXRPnCMZ/view?usp=drive_link"], ["Аттестация сұраныс", "https://drive.google.com/file/d/1IsTf7en-08hGeBPrctXmvMRbbK_c9ou8/view?usp=drive_link"], ["2022-2023 ож Топтар бойынша вариативтер", "https://drive.google.com/file/d/1SbmfAKoHzmpVJQA2GnS-BT8QFSBRWVOh/view?usp=drive_link"], ["2023-2024 ож Топтар бойынша вариативтер", "https://drive.google.com/file/d/1E_4itrVOYdyHzkKe5fmobQ4x-3BPTQ2O/view?usp=drive_link"], ["2024-2025 ож Топтар бойынша вариативтер", "https://drive.google.com/file/d/10zGJTHuJvBPHj5XfD7flnGiMBxIIELAE/view?usp=drive_link"], ["Қ.Р. оқу-ағарту министрінің 2022 жылғы 31 тамыздағы №385 бұйрық 26 тармақ", "https://drive.google.com/file/d/1jZeptPpMyJjMuAkNORVUPL-e0MUep_sl/view?usp=drive_link"], ["Қ.Р. оқу-ағарту министрінің 2022 жылғы 31 тамыздағы №385 бұйрық 28 тармақ", "https://drive.google.com/file/d/1Dx0DaAs9ZAf26urrjRsFDE9fXyrl7gEW/view?usp=drive_link"], ["Өзін-өзі бағалау комиссиясы бұйрығы және хаттамасы", "https://drive.google.com/file/d/1RT-Ui9AFSyc7-RkbPn1aZQo5OqZzEZmU/view?usp=drive_link"], ["Сауалнама ата-ана", "https://drive.google.com/file/d/1DT7qUgPxy4EfyusxntW_nShQGVvaXCoy/view?usp=sharing"], ["Сауалнама педагог", "https://drive.google.com/file/d/1DTjpBr7h1cbs8LTnxAhrM2dF7Lv7o3mE/view?usp=sharing"]], "p": ["Құрметті сайт қолданушысы!", "Қажетті құжат атауы текстін шерту арқылы таңдалған құжатты жаңадан ашылған бетте мазмұнымен таныса аласыз немесе компьютеріңізге жүктеп таныса аласыз!"]}, "yard": {"t": "Балабақша ауласы", "img": ["img/5b49f9acf801.jpg", "img/87ff867914dc.jpg", "img/4d455198df68.jpg", "img/3c310ca7392d.jpg", "img/59e13c16906d.jpg", "img/9964633cb308.jpg", "img/82ecf465df23.jpg", "img/a301aa05d9b6.jpg", "img/47df84c3f753.jpg", "img/a72f48dad2f5.jpg", "img/a4831e187359.jpg", "img/9e429e6700f5.jpg", "img/d639d8dece05.jpg", "img/76e537dacdaa.jpg", "img/707e89585314.jpg"], "docs": [], "p": []}, "interior": {"t": "Балабақшаның ішкі суреттері", "img": ["img/4d5af1c061cc.jpg", "img/ce5bce794a3e.jpg", "img/62c74bf23275.jpg", "img/6e2637dbaa15.jpg", "img/d9ce1cd21da3.jpg", "img/ffc0e65a1cff.jpg", "img/03050a6d4e12.jpg", "img/5924be92ef83.jpg", "img/98c47dd15099.jpg", "img/222b7067cf72.jpg", "img/79c32c79b3bb.jpg", "img/5e7fcd7c08f4.jpg", "img/f5cfd5ea4e6d.jpg", "img/e9d80c4558a7.jpg", "img/5dc48db14c63.jpg"], "docs": [], "p": []}, "ertostik": {"t": "«Ертөстік» ересек тобы", "img": ["img/f5007f6c79d3.jpg", "img/cc3b417ba740.jpg", "img/1c40dd680d47.jpg", "img/87ad93c66917.jpg", "img/6a3a6555a8ba.jpg", "img/6fb35439576b.jpg", "img/d7b148c2f23e.jpg", "img/03b10a1470da.jpg", "img/e257b7823611.jpg", "img/37cd85419489.jpg", "img/a46f1f432c44.jpg", "img/3022c380bc2c.jpg", "img/a13078cf5288.jpg", "img/fa7cf90cd346.jpg", "img/a749be9d24a2.jpg", "img/1950b764ce50.jpg", "img/4d5af1c061cc.jpg", "img/8af2ee637089.jpg", "img/22355b7d0f71.jpg", "img/457abf7915c0.jpg", "img/4d33eb4fad3d.jpg", "img/6842360155d3.jpg", "img/504e570009c6.jpg", "img/d24697e10874.jpg", "img/fc53a742451a.jpg", "img/75250f5b79b8.jpg", "img/8dac2de43e42.jpg", "img/0925e663634f.jpg", "img/5da643618a4a.jpg", "img/e6a48dd89efd.jpg", "img/0984a5ad3693.jpg"], "docs": [], "p": []}, "altyn-saqa": {"t": "«Алтын сақа» ортаңғы тобы", "img": ["img/4d5af1c061cc.jpg", "img/6b07eeae67b0.jpg", "img/ad32ea7ca2ca.jpg", "img/b539ee55339b.jpg", "img/92a5b054cd9d.jpg", "img/c922f469856a.jpg", "img/1b563a75893b.jpg", "img/5d1c52638371.jpg", "img/7f6f8669c71d.jpg", "img/c288fee720b6.jpg", "img/3c71efaab283.jpg", "img/01f1598565b3.jpg", "img/7c78bca7e327.jpg", "img/847fe01ad406.jpg", "img/d1b39b6bc797.jpg", "img/7efba3acb946.jpg", "img/66074c0d3f4b.jpg", "img/89a649561369.jpg", "img/f4c1c69be047.jpg", "img/1f9c9342107c.jpg", "img/aafbe82147f5.jpg", "img/82546376b366.jpg", "img/31936eaff1aa.jpg", "img/1d29ef7bd71f.jpg", "img/34c614f73c9a.jpg", "img/39c338465af6.jpg", "img/0d18d43ca7d3.jpg", "img/736dcebbd850.jpg", "img/ab259c948015.jpg", "img/8f09eefd9ad7.jpg", "img/ceb0fea77911.jpg", "img/ccb6f4e01f1c.jpg", "img/32b168b1ecc0.jpg", "img/1b6c4b88bb52.jpg", "img/6712d618d6ed.jpg", "img/5724b74ec769.jpg", "img/60a1f115f411.jpg", "img/75282f3ef910.jpg", "img/3bc769810d6e.jpg", "img/fc53a742451a.jpg", "img/20b34359fcaa.jpg", "img/bf4db68ca422.jpg", "img/0925e663634f.jpg", "img/57e4833e6a4c.jpg", "img/0984a5ad3693.jpg", "img/7733ea870320.jpg"], "docs": [], "p": ["«АЛЫТН САҚА» ОРТАҢҒЫ ТОБЫ"]}, "admission": {"t": "Балабақшаға тіркелу", "img": [], "docs": [], "p": ["«Бибі-Ажар» бөбекжай-балабақшасына баланы алып келу үшін ата аналар алдымен «Smartnation» порталына тіркеліп кезекке тұрады және орын босағанда жолдама алады. Жолдама алған соң баланың медициналық «Денсаулық паспортын» басқа негізгі құжаттармен балабақшаға алып келеді. Құжаттары дұрыс болса бала балабақшаға қабылданады.", "Баланы балабақшаға алып келген кезде ауыстыратын киім, аяқ киім, ұйықтарда киетін киімдерін қоса алып келеді. Бала балабақшаға үйрену үшін, баланы алғашқы үш күн түсте алып кетеді одан кейін бала толық күнге қалады."]}, "adaptation": {"t": "Баланың балабақшаға бейімделуі", "img": ["img/ba234e45be97.jpg", "img/487d3bd66a43.jpg"], "docs": [], "p": []}, "safety": {"t": "Қауіпсіздік шаралары", "img": ["img/safety-1.jpg", "img/safety-2.jpg", "img/safety-3.jpg", "img/safety-4.jpg"], "docs": [], "p": []}, "consult": {"t": "Ата-аналар консультациялық пункті", "img": ["img/0647132821da.jpg", "img/3465bf57cd4f.jpg", "img/2f2cf2ac4ad0.jpg", "img/7af20b867652.jpg"], "docs": [], "p": []}, "parent-school": {"t": "Аналар, әкелер, әжелер мектебінің жоспары", "img": ["img/3241e286bdf8.jpg", "img/b74da554409e.jpg"], "docs": [], "p": []}, "exercises": {"t": "Белсенді жаттығулар", "img": ["img/593ce3080bb3.jpg", "img/d3c853309e51.jpg", "img/568636aaf7c7.jpg", "img/6bc2db1cc75b.jpg", "img/c66629452269.jpg", "img/1e6c6c544ccc.jpg", "img/147e04ae272d.jpg", "img/9fe616750850.jpg"], "docs": [], "p": []}, "food": {"t": "Балалардың ас мәзірі", "img": ["img/10fedaa983e6.jpg", "img/600d3ec40ecd.jpg", "img/855831218451.jpg", "img/06105bb58ec6.jpg"], "docs": [], "p": []}, "nurse": {"t": "Мейірбике бұрышы", "img": ["img/ce5bce794a3e.jpg", "img/62c74bf23275.jpg", "img/68a1aab58b62.jpg", "img/141ae8044fe5.jpg", "img/fca0a2d06202.jpg"], "docs": [], "p": []}, "sanbulletin": {"t": "Санбюллетень", "img": ["img/e5cc4f1c582e.jpg", "img/8847affa0f5c.jpg", "img/d840a61d828b.jpg", "img/d107384cc167.jpg", "img/fbd06a20b5f9.jpg"], "docs": [], "p": []}, "fixes": {"t": "Кемшіліктер мен толықтырулар", "img": [], "docs": [], "links": [], "p": [], "rows": [{"h": "Мемлекеттік аттесттау қортындысы бойынша кемшіліктерді жою бойынша жұмыс есебі"}, {"h2": "Мемлекеттік аттестаттау нәтижелері бойынша анықталған кемшіліктерді жою іс-шаралары:", "right": [{"l": ["Мемлекеттік аттестаттау нәтижелері бойынша анықталған кемшіліктерді жою туралы мәлімет", "https://drive.google.com/file/d/1FJ0z6xHHI8mCGC6aHjmoG6AxLQqvaGnd/view?usp=sharing"]}, {"l": ["Мемлекеттік аттестаттау нәтижелері бойынша анықталған кемшіліктерді қарастыру және жою іс-шараларын жоспарлау туралы кезектен тыс педагогикалық кеңес хаттамасы", "https://drive.google.com/file/d/1ys-JvZO5tUOv5sVozSYUwBvsDipSleRT/view?usp=sharing"]}, {"l": ["Мемлекеттік аттестаттау нәтижелері бойынша анықталған кемшіліктерді жою туралы бұйрығы", "https://drive.google.com/file/d/1op3qfI8sSXuF8aTH_HoG5ni8vhiEqVlm/view?usp=sharing"]}, {"l": ["Мемлекеттік аттестаттау нәтижелері бойынша анықталған кемшіліктерді жойылғаны туралы есеп", "https://drive.google.com/file/d/1WV_AzdP6BXc9TV0gE_DWAjLPofi9CGXt/view?usp=sharing"]}]}, {"h2": "Кемшіліктерді жою бойынша жүргізілген жұмыстар:"}, {"left": "Қазақстан Республикасы Оқу-ағарту министрінің 2022 жылғы 3 тамыздағы № 348 бұйрығымен бекітілген «Мектепке дейінгі тәрбие мен оқытудың мемлекеттік жалпыға міндетті стандартының» 2 – тарау, 4-тармақ, 2) тармақшасына және Қазақстан Республикасы Оқу-ағарту министрінің 2022 жылғы 31 тамыздағы №385 бұйрығымен бекітілген «Мектепке дейінгі ұйымдар қызметінің үлгілік қағидаларының» 24-тармағы талапқа сәйкестендірілді. Біліктілігін көтеру (растау) бойынша өтініш тасталды.", "right": [{"t": "Мауленкулова Асел Темирхановна педагог-психолог аттестаттауға өтініш білдірді. Мәлімделген педагог-модератор санатының тестінен өтті."}, {"l": ["ПЕДАГОГТЕРДІҢ БІЛІМІН БАҒАЛАУДАН ӨТУ ТУРАЛЫ СЕРТИФИКАТЫ", "https://drive.google.com/file/d/1HLXtuxbuUJzI3gFhO1sXfWg5oTF3RrUV/view?usp=sharing"]}, {"t": "Алтеева Индира Сагимбековна тәрбиеші аттестаттауға өтініш білдірді. Мәлімделген педагог-модератор санатының тестінен өтті."}, {"l": ["ПЕДАГОГТЕРДІҢ БІЛІМІН БАҒАЛАУДАН ӨТУ ТУРАЛЫ СЕРТИФИКАТЫ", "https://drive.google.com/file/d/1Rnxlp-pdKVnfoXWq1AiVfthtBisTE-wK/view?usp=sharing"]}, {"l": ["Біліктілік санаттарының куәліктері мен бұйрығы", "https://drive.google.com/file/d/11ksy5_mOBYil3tn4RsnXjMqcMY1rJKr2/view?usp=sharing"]}]}, {"left": "Балабақшаның 2024-2025 оқу жылында «Ертөстік», «Алтын сақа» топтардағы оқу-тәрбие процесінің циклограммасында ұйымдастырылған іс-әрекеті мен ұйымдастырылған іс әрекет кестесімен Қазақстан Республикасы Білім және ғылым министрінің м.а. 2016 жылғы 12 тамыздағы №499 бұйрығымен бекітілген «Мектепке дейінгі тәрбие мен оқытудың үлгілік оқу бағдарламасы» талаптарына сәйкес сәйкестендірілді.", "right": [{"l": ["2024-2025 ож Ұйымдастырылған іс-әрекет кестесі", "https://drive.google.com/file/d/1sbMdM5vn5Q2DGP3PORLIpahQPh8G2W41/view?usp=sharing"]}]}, {"left": "2024-2025 оқу жылында «Ертөстік», «Алтын сақа» топта ұйымдастырылған іс-әрекеттің оқу міндеттерінен тұратын перспективалық жоспары Қазақстан Республикасы Білім және ғылым министрінің 2020 жылғы 6 сәуірдегі №130 бұйрығына сәйкестендірілді.", "right": [{"l": ["2024-2025 ож Ертөстік ересек топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/125N_--RuWFiWR3iEuLMx2MXr7hw9Pb21/view?usp=sharing"]}, {"l": ["2024-2025 ож Алтын сақа ортаңғы топтың перспективалық жоспар, циклограммасы", "https://drive.google.com/file/d/1yeZHi8fLUr989e0YiMv9AtA4CEmimaJl/view?usp=sharing"]}]}]}, "head": {"t": "Меңгеруші блогы", "p": [], "img": [], "docs": []}, "symbols": {"t": "Мемлекеттік рәміздер", "p": [], "img": [], "docs": []}}, "H": {"hero": "img/5d8d1c19f611.jpg", "g1": "img/ee406194874f.jpg", "g2": "img/6e64548179d2.jpg", "gal": ["img/3162db8bfd2a.jpg", "img/22072dc92345.jpg", "img/33ddb7253097.jpg", "img/4d0c02b12be8.jpg", "img/3757fce3c260.jpg", "img/9c017a22681b.jpg", "img/37fe9bfff7ae.jpg", "img/ff7aaf5933e1.jpg", "img/f2b83ba4de70.jpg", "img/f92db6b227df.jpg", "img/a48d2cad6f35.jpg", "img/b951f6b0bf62.jpg", "img/74b9db967875.jpg", "img/7b884203bf12.jpg", "img/3643b544a894.jpg", "img/4320b1bcba32.jpg", "img/90ab40ac93b0.jpg", "img/950bac31181e.jpg", "img/b133911cff90.jpg", "img/820d8923173f.jpg", "img/8d9ab48d5e90.jpg", "img/d49e37ea345b.jpg", "img/19f2b35717fa.jpg", "img/219c53f76116.jpg", "img/21ea4ef2aecd.jpg", "img/5bbf22b20a3d.jpg", "img/7663ca9b0a30.jpg", "img/6421abe0e73f.jpg", "img/b2edb4a839ba.jpg", "img/a0a9e9f5226f.jpg", "img/d6ffc238c1d5.jpg", "img/724c48dd9388.jpg", "img/33938c895a4f.jpg", "img/99a34d5011c2.jpg", "img/9669bd0c5fa7.jpg", "img/344d0e30e7d3.jpg", "img/b3778dd901d7.jpg", "img/f5d094acb1b9.jpg", "img/14808feb34ad.jpg", "img/0e20b84d00d2.jpg", "img/e506e48cd5b0.jpg", "img/2e4d6c134818.jpg", "img/a9aadf3c05ef.jpg", "img/d12b237c7ed4.jpg", "img/d229f4cb2ec1.jpg", "img/dab45a0c8b53.jpg", "img/256be350d9aa.jpg", "img/57ae0f696cc0.jpg"]}};
+</script>
+<script>
+{
+const {P,H}=DATA;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MENU=[
+ ["Басты бет","home"],
+ ["Балабақша",["head","about","bin","license","staff","kids","teachers","qual","press","council","contacts","ethics","symbols"]],
+ ["Әдістемелік жұмыс",["schedule","matinee","school","tarbie","open"]],
+ ["Өзін-өзі бағалау","self"],
+ ["Балабақшамен танысу",["yard","interior","ertostik","altyn-saqa"]],
+ ["Ата-аналарға",["admission","adaptation","safety","consult","parent-school"]],
+ ["Денсаулық",["exercises","food","nurse","sanbulletin"]],
+ ["Кемшіліктер мен толықтырулар","fixes"]
+];
+const ul=$("menu"),nav=$("nav"),burger=$("burger");
+ul.innerHTML=MENU.map(([n,v],i)=>Array.isArray(v)
+ ?`<li data-g="${i}"><button aria-expanded="false">${n}</button><ul class="sub">${v.map(s=>`<li><a href="#${s}">${esc(P[s].t)}</a></li>`).join("")}</ul></li>`
+ :`<li data-g="${i}"><a href="#${v}">${n}</a></li>`).join("");
+const closeAll=()=>ul.querySelectorAll("li.open").forEach(l=>{l.classList.remove("open");l.firstElementChild.setAttribute("aria-expanded","false")});
+ul.addEventListener("click",e=>{
+ const b=e.target.closest("button");
+ if(b){const li=b.parentElement,o=li.classList.contains("open");closeAll();if(!o){li.classList.add("open");b.setAttribute("aria-expanded","true")}return}
+ if(e.target.closest("a")){closeAll();nav.classList.remove("show");burger.setAttribute("aria-expanded","false")}
+});
+document.addEventListener("click",e=>{if(!e.target.closest("#nav"))closeAll()});
+burger.addEventListener("click",()=>{const s=nav.classList.toggle("show");burger.setAttribute("aria-expanded",s)});
+
+// lightbox
+let LB=[],li=0;
+const lb=$("lb"),lbI=$("lbI");
+const show=()=>{lbI.src=LB[li];$("lbN").textContent=(li+1)+" / "+LB.length};
+const openLB=(list,i)=>{LB=list;li=i;show();lb.hidden=false;$("lbX").focus()};
+const mv=d=>{li=(li+d+LB.length)%LB.length;show()};
+$("lbP").onclick=()=>mv(-1);$("lbF").onclick=()=>mv(1);$("lbX").onclick=()=>lb.hidden=true;
+lb.addEventListener("click",e=>{if(e.target===lb)lb.hidden=true});
+const photos=list=>list.map((s,i)=>`<button data-i="${i}" aria-label="Суретті үлкейту"><img src="${s}" alt="" loading="lazy" decoding="async"></button>`).join("");
+document.addEventListener("click",e=>{const b=e.target.closest(".photos button");if(b)openLB(b.parentElement._list,+b.dataset.i)});
+// doc viewer
+const dv=$("dv");
+const openDoc=d=>{$("dvT").textContent=d.t;$("dvB").innerHTML=d.p.map((p,i)=>`<img src="${d.d}/${p}" alt="${i+1}" loading="lazy">`).join("");dv.hidden=false;dv.scrollTop=0;$("dvX").focus()};
+$("dvX").onclick=()=>dv.hidden=true;
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){closeAll();lb.hidden=true;dv.hidden=true}
+ if(!lb.hidden&&e.key==="ArrowLeft")mv(-1);
+ if(!lb.hidden&&e.key==="ArrowRight")mv(1);
+});
+
+const headHTML=()=>{const [n,r,im]=P.staff.staff[0];return `<img src="${im}" alt="${esc(n)}"><div><small>${esc(r)}</small><h3>${esc(n)}</h3><p style="margin:0 0 14px;color:var(--soft)">Ата-аналар мен азаматтардың сұрақтары мен ұсыныстарын қабылдаймыз.</p><a class="btn" href="#contacts">Хабарласу</a></div>`};
+$("headCard").innerHTML=headHTML();
+const eye=$("eye"),HT=document.documentElement;let ES={on:false,z:"1.15",c:"light",img:true};
+try{ES=Object.assign(ES,JSON.parse(localStorage.getItem("eye2")||"{}"))}catch(e){}
+const applyEye=()=>{HT.classList.toggle("eye",ES.on);HT.style.setProperty("--ez",ES.z);HT.dataset.ec=ES.c;HT.classList.toggle("noimg",!ES.img);
+ eye.setAttribute("aria-pressed",ES.on);eye.textContent=ES.on?"Кәдімгі нұсқа":"Нашар көретіндерге арналған нұсқа";
+ document.querySelectorAll("#eyebar [data-ez]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.ez===ES.z));
+ document.querySelectorAll("#eyebar [data-ec]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.ec===ES.c));
+ $("eimg").textContent=ES.img?"Өшіру":"Қосу";
+ try{localStorage.setItem("eye2",JSON.stringify(ES))}catch(e){}};
+eye.onclick=()=>{ES.on=!ES.on;applyEye();scrollTo(0,0)};
+$("eoff").onclick=()=>{ES.on=false;applyEye()};
+$("eimg").onclick=()=>{ES.img=!ES.img;applyEye()};
+document.querySelectorAll("#eyebar [data-ez]").forEach(b=>b.onclick=()=>{ES.z=b.dataset.ez;applyEye()});
+document.querySelectorAll("#eyebar [data-ec]").forEach(b=>b.onclick=()=>{ES.c=b.dataset.ec;applyEye()});
+applyEye();
+// home tiles
+const IC={
+ house:'<svg viewBox="0 0 60 60"><path d="M8 30 30 10l22 20v22H8z" fill="#fff"/><rect x="25" y="36" width="10" height="16" rx="3" fill="currentColor"/><circle cx="30" cy="25" r="4" fill="currentColor"/></svg>',
+ team:'<svg viewBox="0 0 60 60" fill="#fff"><circle cx="20" cy="20" r="8"/><circle cx="40" cy="20" r="8"/><path d="M6 48q0-16 14-16t14 16zM26 48q0-16 14-16t14 16z"/></svg>',
+ kids:'<svg viewBox="0 0 60 60"><ellipse cx="22" cy="20" rx="11" ry="13" fill="#fff"/><ellipse cx="40" cy="24" rx="10" ry="12" fill="#ffffffcc"/><path d="M22 33q-3 10 2 20M40 36q3 8-1 17" stroke="#fff" stroke-width="2.5" fill="none"/></svg>',
+ heart:'<svg viewBox="0 0 60 60"><path d="M30 52S6 38 6 22a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 16-24 30-24 30z" fill="#fff"/></svg>',
+ apple:'<svg viewBox="0 0 60 60"><path d="M30 18c-8-6-22-2-22 14 0 12 8 22 14 22 4 0 5-2 8-2s4 2 8 2c6 0 14-10 14-22 0-16-14-20-22-14z" fill="#fff"/><path d="M30 18q0-8 8-12" stroke="#fff" stroke-width="3" fill="none"/></svg>',
+ doc:'<svg viewBox="0 0 60 60"><rect x="12" y="6" width="36" height="48" rx="6" fill="#fff"/><path d="M20 20h20M20 30h20M20 40h12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>'
+};
+const TILES=[["about","Балабақша туралы","house","#4fb3ff"],["staff","Біздің ұжым","team","#ff5fa2"],["ertostik","Топтарымыз","kids","#ff9a3d"],["admission","Ата-аналарға","heart","#8a5cf6"],["food","Денсаулық","apple","#2fbf63"],["self","Құжаттар","doc","#ff6b57"]];
+$("tiles").innerHTML=TILES.map(([h,t,i,c])=>`<a class="tile" href="#${h}" style="background:${c};color:${c}">${IC[i]}<span style="color:#fff">${t}</span></a>`).join("");
+// home
+$("heroImg").src=H.hero;$("g1").src=H.g1;$("g2").src=H.g2;
+const hg=$("homeGal");let shown=12;
+const drawHome=()=>{hg._list=H.gal;hg.innerHTML=photos(H.gal.slice(0,shown));$("more").hidden=shown>=H.gal.length};
+$("more").onclick=()=>{shown+=12;drawHome()};drawHome();
+
+// pages
+const groupOf=s=>MENU.find(([,v])=>Array.isArray(v)?v.includes(s):v===s);
+function render(s){
+ const pg=P[s];let h="";
+ if(s==="head"){const m=P.staff.staff[0];h+=`<div class="hcard" style="max-width:640px">${headHTML()}</div>`}
+ if(s==="symbols")h+=`<p>Қазақстан Республикасының мемлекеттік рәміздері – Мемлекеттік Ту, Мемлекеттік Елтаңба және Мемлекеттік Әнұран.</p><div class="cards3">${[["Мемлекеттік Ту","Көгілдір түсті тікбұрышты мата, ортасында шұғылалы күн, оның астында қалықтаған қыран, сабының тұсында ұлттық ою-өрнек. Авторы – Шәкен Ниязбеков.","#1e7fd0"],["Мемлекеттік Елтаңба","Дөңгелек пішінді, ортасында шаңырақ, екі жағында қанатты тұлпарлар бейнеленген. Авторлары – Жандарбек Мәлібеков пен Шот-Аман Уәлиханов.","#d49a00"],["Мемлекеттік Әнұран","«Менің Қазақстаным» әні. Сөзін жазғандар – Жұмекен Нәжімеденов пен Нұрсұлтан Назарбаев, әнін жазған – Шәмші Қалдаяқов.","#2fbf63"]].map(([a,b,c])=>`<div style="border-top:10px solid ${c}"><h3>${a}</h3><p>${b}</p></div>`).join("")}</div><p>Толық ақпарат пен ресми бейнелері: <a href="https://egov.kz/cms/ru/articles/state_symbols">egov.kz – Мемлекеттік рәміздер</a></p>`;
+ if(s==="contacts")h+=`<dl class="info"><dt>Орналасқан жері</dt><dd>Түркістан облысы, Отырар ауданы, Арыс ауылы, Парасат көшесі №1 ғимарат</dd><dt>Ұялы телефон</dt><dd><a href="tel:+77778865757">8 777 886 57 57</a></dd><dt>Электронды пошта</dt><dd><a href="mailto:bbibiazhar@mail.ru">bbibiazhar@mail.ru</a></dd><dt>Сайт</dt><dd>bibi-azhar-edu.kz</dd></dl>`;
+ h+=pg.p.map(t=>/:$/.test(t)&&t.length<120?`<h2>${esc(t)}</h2>`:`<p>${esc(t)}</p>`).join("");
+ if(pg.rows){const it=x=>x.l?`<a class="pill" href="${esc(x.l[1])}">${esc(x.l[0])}</a>`:`<p>${esc(x.t)}</p>`;
+  h+=pg.rows.map(r=>r.h?`<h2 class="rh">${esc(r.h)}</h2>`:r.h2&&!r.right?`<h2>${esc(r.h2)}</h2>`:r.h2?`<div class="rc one"><h3>${esc(r.h2)}</h3><div class="rr">${r.right.map(it).join("")}</div></div>`:`<div class="rc"><div class="rl">${esc(r.left)}</div><div class="rr">${r.right.map(it).join("")}</div></div>`).join("")}
+ if(pg.staff)h+=`<div class="staff">${pg.staff.map(([n,r,im])=>`<div>${im?`<img src="${im}" alt="${esc(n)}" loading="lazy">`:""}<b>${esc(n)}</b><span>${esc(r)}</span></div>`).join("")}</div>`;
+ if(pg.docs.length)h+=`<h2>Құжаттар</h2><div class="docs">${pg.docs.map((d,i)=>`<div class="doc"><img src="${d.d}/${d.p[0]}" alt="" loading="lazy"><div><b>${esc(d.t)}</b><small>${d.n} бет</small></div><button class="btn" data-doc="${i}">Ашу</button></div>`).join("")}</div>`;
+ if(pg.video)h+=`<h2>Бейнежазба</h2><video src="${pg.video}" controls preload="metadata" playsinline></video>`;
+ if(pg.links&&pg.links.length)h+=`<h2>Құжаттар тізімі</h2><p class="note">Құжат атауын басқанда ол Google Drive-та ашылады.</p><ul class="links">${pg.links.map(([t,u])=>`<li><a href="${esc(u)}"><svg viewBox="0 0 30 36" aria-hidden="true"><path d="M3 3a3 3 0 0 1 3-3h13l8 8v25a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" fill="#4fb3ff"/><path d="M19 0v6a2 2 0 0 0 2 2h6z" fill="#1e7fd0"/><path d="M9 16h12M9 21h12M9 26h8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>${esc(t)}</a></li>`).join("")}</ul>`;
+ if(pg.img.length)h+=`<div class="photos" id="pg"></div>`;
+ if(!h)h=`<p class="empty">Бұл бетке ақпарат жақында қосылады.</p>`;
+ const c=$("content");c.innerHTML=h;
+ const g=$("pg");if(g){g._list=pg.img;g.innerHTML=photos(pg.img)}
+ c.querySelectorAll("[data-doc]").forEach(b=>b.onclick=()=>openDoc(pg.docs[+b.dataset.doc]));
+}
+function route(){
+ const s=location.hash.slice(1),pg=P[s];
+ ul.querySelectorAll("li[data-g]").forEach(l=>l.classList.remove("cur"));
+ lb.hidden=true;dv.hidden=true;
+ if(!pg){$("homeView").hidden=false;$("pageView").hidden=true;document.title="Бибі-Ажар бөбекжай-балабақшасы";ul.querySelector('li[data-g="0"]').classList.add("cur");scrollTo(0,0);return}
+ const g=groupOf(s),grp=Array.isArray(g[1]);
+ ul.querySelector(`li[data-g="${MENU.indexOf(g)}"]`).classList.add("cur");
+ $("ptitle").textContent=pg.t;document.title=pg.t+" – Бибі-Ажар";
+ $("crumbs").innerHTML=`<a href="#home">Басты бет</a><span>›</span>`+(grp?`<span>${g[0]}</span><span>›</span>`:"")+`<span>${esc(pg.t)}</span>`;
+ const side=$("side");side.hidden=!grp;side.parentElement.classList.toggle("solo",!grp);
+ side.innerHTML=grp?`<b>${g[0]}</b>`+g[1].map(x=>`<a href="#${x}"${x===s?' class="on" aria-current="page"':""}>${esc(P[x].t)}</a>`).join(""):"";
+ render(s);
+ $("homeView").hidden=true;$("pageView").hidden=false;scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+}
+</script>
+</body>
+</html>
