@@ -231,13 +231,31 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 <style>
 .gal{padding:64px 0}
 .gal>.wrap>p{color:var(--soft);max-width:44em}
+.sl{position:relative;margin-top:22px}
+.sl-view{overflow:hidden;border-radius:22px}
+.sl-track{display:flex;gap:18px;transition:transform .7s ease}
+.sl-track button{flex:0 0 calc((100% - 36px)/3);aspect-ratio:4/3;border:0;padding:0;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#e8eef7;box-shadow:0 6px 16px rgba(22,104,176,.15)}
+.sl-track img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.sl-track button:hover img{transform:scale(1.05)}
+.sl-arr{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:#ffc83d;color:#123;font-size:26px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);z-index:2;display:grid;place-items:center}
+.sl-arr:hover{background:#ffb300}
+.sl-prev{left:-14px}.sl-next{right:-14px}
+.sl-dots{display:flex;justify-content:center;gap:8px;margin-top:16px;flex-wrap:wrap}
+.sl-dots i{width:10px;height:10px;border-radius:50%;background:#c9d6e8;cursor:pointer;transition:.3s}
+.sl-dots i.on{background:#1668b0;width:28px;border-radius:6px}
+@media(max-width:900px){.sl-track button{flex-basis:calc((100% - 18px)/2)}}
+@media(max-width:560px){.sl-track button{flex-basis:100%}.sl-prev{left:4px}.sl-next{right:4px}}
 </style>
 <section class="gal">
  <div class="wrap">
   <h2>Бізбен бірге өткен қуанышты сәттер</h2>
   <p>Балабақшамыздың күнделікті өмірінен, мерекелер мен шығармашылық жобаларынан жиналған көріністер. Әрбір сурет – балаларымыздың бақытты сәттері мен отбасы мен тәрбиешілеріміздің шынайы эмоцияларын бейнелейді.</p>
-  <div class="photos" id="homeGal"></div>
-  <button class="btn" id="more" style="margin-top:18px">Тағы көрсету</button>
+  <div class="sl" id="sl">
+   <button class="sl-arr sl-prev" aria-label="Алдыңғы">‹</button>
+   <div class="sl-view"><div class="sl-track" id="homeGal"></div></div>
+   <button class="sl-arr sl-next" aria-label="Келесі">›</button>
+   <div class="sl-dots" id="slDots"></div>
+  </div>
  </div>
 </section>
 </div>
@@ -422,9 +440,27 @@ const TILES=[["about","Балабақша туралы","house","#4fb3ff"],["sta
 $("tiles").innerHTML=TILES.map(([h,t,i,c])=>`<a class="tile" href="#${h}" style="background:${c};color:${c}">${IC[i]}<span style="color:#fff">${t}</span></a>`).join("");
 // home
 $("heroImg").src=H.hero;$("g1").src=H.g1;$("g2").src=H.g2;
-const hg=$("homeGal");let shown=12;
-const drawHome=()=>{hg._list=H.gal;hg.innerHTML=photos(H.gal.slice(0,shown));$("more").hidden=shown>=H.gal.length};
-$("more").onclick=()=>{shown+=12;drawHome()};drawHome();
+const hg=$("homeGal"),sl=$("sl"),dots=$("slDots");
+hg.innerHTML=H.gal.map((s,i)=>`<button data-i="${i}" aria-label="Суретті үлкейту"><img data-src="${s}" alt="" decoding="async"></button>`).join("");
+hg.onclick=e=>{const b=e.target.closest("button");if(b)openLB(H.gal,+b.dataset.i)};
+let pos=0,timer;
+const per=()=>innerWidth<=560?1:innerWidth<=900?2:3;
+const pages=()=>Math.ceil(H.gal.length/per());
+const go=n=>{const k=per(),pg=pages();n=(n%pg+pg)%pg;pos=n;
+ const st=n*k;[...hg.children].forEach((b,i)=>{if(i<st+k*2){const im=b.firstChild;if(!im.src)im.src=im.dataset.src}});
+ const w=hg.children[0].getBoundingClientRect().width+18;
+ hg.style.transform=`translateX(${-Math.min(st,H.gal.length-k)*w}px)`;
+ if(dots.children.length!==pg)dots.innerHTML=Array.from({length:pg},(_,i)=>`<i data-n="${i}"></i>`).join("");
+ [...dots.children].forEach((d,i)=>d.classList.toggle("on",i===n))};
+const auto=()=>{clearInterval(timer);timer=setInterval(()=>go(pos+1),4000)};
+sl.querySelector(".sl-prev").onclick=()=>{go(pos-1);auto()};
+sl.querySelector(".sl-next").onclick=()=>{go(pos+1);auto()};
+dots.onclick=e=>{const d=e.target.closest("i");if(d){go(+d.dataset.n);auto()}};
+sl.onmouseenter=()=>clearInterval(timer);sl.onmouseleave=auto;
+let tx=0;sl.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;clearInterval(timer)},{passive:true});
+sl.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)go(pos+(dx<0?1:-1));auto()});
+addEventListener("resize",()=>go(Math.min(pos,pages()-1)));
+requestAnimationFrame(()=>{go(0);auto()});
 
 // pages
 const groupOf=s=>MENU.find(([,v])=>Array.isArray(v)?v.includes(s):v===s);
