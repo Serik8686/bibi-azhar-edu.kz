@@ -21,13 +21,14 @@ html{scroll-padding-top:80px}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .btn{box-shadow:0 5px 0 #d99a00;transition:transform .15s,box-shadow .15s;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font:800 16px Nunito,sans-serif;text-decoration:none;background:var(--sun);color:#1b2a3a;border:0;cursor:pointer}
 .btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #d99a00}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #d99a00}
+.wave,.gwave,.hills{overflow:visible}
 .wave{display:block;width:100%;height:60px}
 @keyframes float{50%{transform:translateY(-12px)}}@keyframes drift{from{transform:translateX(-30px)}to{transform:translateX(30px)}}@keyframes spin{to{transform:rotate(360deg)}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rbg" x1="0" x2="1" y1="0" y2="0"><stop offset=".166" stop-color="#ff6b57"/><stop offset=".166" stop-color="#ff9a3d"/><stop offset=".333" stop-color="#ff9a3d"/><stop offset=".333" stop-color="#ffc83d"/><stop offset=".5" stop-color="#ffc83d"/><stop offset=".5" stop-color="#2fbf63"/><stop offset=".666" stop-color="#2fbf63"/><stop offset=".666" stop-color="#4fb3ff"/><stop offset=".833" stop-color="#4fb3ff"/><stop offset=".833" stop-color="#8a5cf6"/></linearGradient></defs></svg>
 
 <style>
 header{position:relative;z-index:20;background:var(--sky);color:#fff}
@@ -154,7 +155,7 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
   </div>
   <div style="position:relative"><img id="heroImg" alt="«Бибі-Ажар» балабақшасы"><svg class="balloon" style="right:10px;bottom:-34px;animation-delay:-2s" viewBox="0 0 40 70" aria-hidden="true"><ellipse cx="20" cy="20" rx="17" ry="20" fill="#2fbf63"/><path d="M20 40q-4 14 2 28" stroke="#fff" stroke-width="2" fill="none"/></svg></div>
  </div>
- <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0V60H0z" fill="var(--bg)"/></svg>
+ <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0V60H0z" fill="var(--bg)"/><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0" fill="none" stroke="url(#rbg)" stroke-width="7" vector-effect="non-scaling-stroke"/></svg>
 </section>
 
 <style>
@@ -180,7 +181,6 @@ html.eye .rbow{display:none}
 .fact:nth-child(2) b{color:#e8405e}.fact:nth-child(3) b{color:#c78800}.fact:nth-child(4) b{color:#1f9e4f}
 @media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
 </style>
-<div class="rbow" aria-hidden="true"></div>
 <section class="about">
  <div class="wrap">
   <div>
@@ -208,8 +208,7 @@ html.eye .rbow{display:none}
 .gcard h3{font-size:23px;padding:18px 22px 22px;margin:0}
 @media(max-width:700px){.gr{grid-template-columns:1fr}}
 </style>
-<div class="rbow" aria-hidden="true"></div>
-<svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50V25q180-30 360 0t360 0 360 0 360 0v25z" fill="#ffc83d"/></svg>
+<svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50V25q180-30 360 0t360 0 360 0 360 0v25z" fill="#ffc83d"/><path d="M0 25q180-30 360 0t360 0 360 0 360 0" fill="none" stroke="url(#rbg)" stroke-width="7" vector-effect="non-scaling-stroke"/></svg>
 <section class="groups">
  <div class="wrap">
   <h2>Біздің топтарымыз</h2>
@@ -219,7 +218,7 @@ html.eye .rbow{display:none}
   </div>
  </div>
 </section>
-<svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v25q180 30 360 0t360 0 360 0 360 0V0z" fill="#ffc83d"/></svg>
+<svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v25q180 30 360 0t360 0 360 0 360 0V0z" fill="#ffc83d"/><path d="M0 25q180 30 360 0t360 0 360 0 360 0" fill="none" stroke="url(#rbg)" stroke-width="7" vector-effect="non-scaling-stroke"/></svg>
 
 <style>
 .hd{padding:56px 0 10px}
@@ -235,7 +234,6 @@ html.eye .rbow{display:none}
 @media(max-width:860px){.hd .wrap{grid-template-columns:1fr}}
 @media(max-width:480px){.hcard{grid-template-columns:1fr}.hcard img{width:100%;height:260px}.ulinks{grid-template-columns:1fr}}
 </style>
-<div class="rbow" aria-hidden="true"></div>
 <section class="hd">
  <div class="wrap">
   <div class="hcard" id="headCard"></div>
@@ -267,7 +265,6 @@ html.eye .rbow{display:none}
 @media(max-width:900px){.sl-track button{flex-basis:calc((100% - 18px)/2)}}
 @media(max-width:560px){.sl-track button{flex-basis:100%}.sl-prev{left:4px}.sl-next{right:4px}}
 </style>
-<div class="rbow" aria-hidden="true"></div>
 <section class="gal">
  <div class="wrap">
   <h2>Бізбен бірге өткен қуанышты сәттер</h2>
@@ -342,7 +339,7 @@ video{width:100%;max-width:420px;border-radius:18px;background:#000;margin:16px 
 @media(max-width:560px){.info{grid-template-columns:1fr;gap:2px}.info dd{margin-bottom:10px}}
 </style>
 <div id="pageView" hidden>
- <section class="ptop"><div class="wrap"><div class="crumbs" id="crumbs"></div><h1 id="ptitle"></h1></div><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0V60H0z" fill="var(--bg)"/></svg></section>
+ <section class="ptop"><div class="wrap"><div class="crumbs" id="crumbs"></div><h1 id="ptitle"></h1></div><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0V60H0z" fill="var(--bg)"/><path d="M0 30q120-30 240 0t240 0 240 0 240 0 240 0 240 0" fill="none" stroke="url(#rbg)" stroke-width="7" vector-effect="non-scaling-stroke"/></svg></section>
  <div class="wrap pbody"><aside class="side" id="side"></aside><div class="content" id="content"></div></div>
 </div>
 
@@ -355,8 +352,7 @@ video{width:100%;max-width:420px;border-radius:18px;background:#000;margin:16px 
 .contact p{margin:0}
 footer{background:#1f9e4f;color:#eafff0;padding:20px 0;font-size:14px}
 </style>
-<div class="rbow" aria-hidden="true"></div>
-<svg class="hills" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V40Q200 0 420 35T860 30t580 10v30z" fill="#2fbf63"/></svg>
+<svg class="hills" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V40Q200 0 420 35T860 30t580 10v30z" fill="#2fbf63"/><path d="M0 40Q200 0 420 35T860 30t580 10" fill="none" stroke="url(#rbg)" stroke-width="7" vector-effect="non-scaling-stroke"/></svg>
 <section class="contact">
  <div class="wrap">
   <div><h3>Мекенжай</h3><p>Түркістан облысы, Отырар ауданы, Арыс ауылы, Парасат көшесі №1</p></div>
