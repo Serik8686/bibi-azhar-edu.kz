@@ -64,7 +64,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:7px
 li.open>.sub{display:block}
 .burger{display:none;margin-left:auto;background:#ffffff26;border:0;color:#fff;border-radius:10px;width:46px;height:46px;font-size:22px;cursor:pointer}
 @media(max-width:1440px) and (min-width:1181px){#menu>li>a,#menu>li>button{font-size:15px;padding:8px 7px}}
-@media(min-width:1600px){.wrap{max-width:min(1760px,90vw)}.hero .wrap{max-width:1240px}body{font-size:18px}.ptop .wrap{max-width:none}}
+@media(min-width:1600px){.wrap{max-width:min(1760px,90vw)}body{font-size:18px}.ptop .wrap{max-width:none}}
 @media(min-width:1600px){#menu{max-width:none;justify-content:space-evenly;padding:8px 24px}#menu>li>a,#menu>li>button{font-size:clamp(18px,1.05vw,22px);padding:10px 16px;min-height:52px}}
 @media(max-width:1180px){.burger{display:block}#nav{display:none;position:absolute;left:0;right:0;top:100%;background:#1668b0;padding:8px 16px 16px;max-height:80vh;overflow:auto}#nav.show{display:block}#menu{flex-direction:column;padding:0}.sub,#menu>li:nth-child(-n+3) .sub{position:static;box-shadow:none;margin:0 0 6px 12px}}
 </style>
@@ -131,7 +131,12 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 .hero img.kid{display:none;position:absolute;bottom:20px;z-index:2;height:250px;width:auto;aspect-ratio:auto;object-fit:contain;border:0;border-radius:0;box-shadow:none;background:none;margin:0;max-width:none;filter:drop-shadow(0 6px 10px rgba(0,40,90,.35));pointer-events:none}
 .kid-l{left:max(80px,calc(50% - 800px))}
 .kid-r{right:max(80px,calc(50% - 850px))}
-@media(min-width:1760px){.hero img.kid{display:block}}
+@media(min-width:1760px){.hero img.kid{display:block;height:300px}
+ .hero{--hw:min(1700px,calc(100vw - 600px))}.hero .wrap{max-width:var(--hw);gap:48px;padding-block:20px 8px}
+ .kid-l{left:max(50px,calc(50% - var(--hw)/2 - 230px))}.kid-r{right:max(50px,calc(50% - var(--hw)/2 - 280px))}
+ .hero h1{font-size:clamp(52px,3.2vw,68px)}.hero p{font-size:clamp(20px,1.15vw,24px);max-width:40em}.lead{font-size:clamp(17px,1vw,20px)!important}
+ .hero .btn{font-size:19px;padding:12px 24px}}
+@media(min-width:1300px) and (max-width:1759px){.hero h1{font-size:46px}.hero p{font-size:19px}.hero .wrap{padding-block:16px 6px}}
 @media(min-width:1300px) and (max-width:1759px){.hero .wrap{padding-inline:120px;gap:24px}.hero h1{font-size:40px;white-space:nowrap}.hero img.kid{display:block;height:175px}.kid-l{left:calc(50% - 612px)}.kid-r{right:calc(50% - 625px)}}
 @keyframes kidb{50%{transform:translateY(-6px)}}
 .kid-l{animation:kidb 3s ease-in-out infinite}.kid-r{animation:kidb 3s ease-in-out 1.5s infinite}
@@ -153,8 +158,10 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 </section>
 
 <style>
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;padding-block:20px 10px}
-.tile{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:22px 12px;border-radius:26px;color:#fff;text-decoration:none;font-weight:900;font-size:17px;line-height:1.2;box-shadow:0 7px 0 #0002;transition:transform .2s}
+.rbow{height:7px;margin:18px 0 0;background:linear-gradient(90deg,#ff6b57 0 16.6%,#ff9a3d 0 33.3%,#ffc83d 0 50%,#2fbf63 0 66.6%,#4fb3ff 0 83.3%,#8a5cf6 0)}
+html.eye .rbow{display:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,170px));justify-content:center;gap:18px;padding-block:20px 10px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1/1;gap:10px;text-align:center;padding:12px;border-radius:26px;color:#fff;text-decoration:none;font-weight:900;font-size:17px;line-height:1.2;box-shadow:0 7px 0 #0002;transition:transform .2s}
 .tile:hover{transform:translateY(-6px) rotate(-2deg)}
 .tile svg{width:58px;height:58px}
 </style>
@@ -173,6 +180,7 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 .fact:nth-child(2) b{color:#e8405e}.fact:nth-child(3) b{color:#c78800}.fact:nth-child(4) b{color:#1f9e4f}
 @media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
 </style>
+<div class="rbow" aria-hidden="true"></div>
 <section class="about">
  <div class="wrap">
   <div>
@@ -200,6 +208,7 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 .gcard h3{font-size:23px;padding:18px 22px 22px;margin:0}
 @media(max-width:700px){.gr{grid-template-columns:1fr}}
 </style>
+<div class="rbow" aria-hidden="true"></div>
 <svg class="gwave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50V25q180-30 360 0t360 0 360 0 360 0v25z" fill="#ffc83d"/></svg>
 <section class="groups">
  <div class="wrap">
@@ -226,6 +235,7 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 @media(max-width:860px){.hd .wrap{grid-template-columns:1fr}}
 @media(max-width:480px){.hcard{grid-template-columns:1fr}.hcard img{width:100%;height:260px}.ulinks{grid-template-columns:1fr}}
 </style>
+<div class="rbow" aria-hidden="true"></div>
 <section class="hd">
  <div class="wrap">
   <div class="hcard" id="headCard"></div>
@@ -257,6 +267,7 @@ html.eye.noimg img,html.eye.noimg .photos,html.eye.noimg video{display:none!impo
 @media(max-width:900px){.sl-track button{flex-basis:calc((100% - 18px)/2)}}
 @media(max-width:560px){.sl-track button{flex-basis:100%}.sl-prev{left:4px}.sl-next{right:4px}}
 </style>
+<div class="rbow" aria-hidden="true"></div>
 <section class="gal">
  <div class="wrap">
   <h2>Бізбен бірге өткен қуанышты сәттер</h2>
@@ -344,6 +355,7 @@ video{width:100%;max-width:420px;border-radius:18px;background:#000;margin:16px 
 .contact p{margin:0}
 footer{background:#1f9e4f;color:#eafff0;padding:20px 0;font-size:14px}
 </style>
+<div class="rbow" aria-hidden="true"></div>
 <svg class="hills" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V40Q200 0 420 35T860 30t580 10v30z" fill="#2fbf63"/></svg>
 <section class="contact">
  <div class="wrap">
