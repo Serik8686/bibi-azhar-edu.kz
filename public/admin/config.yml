@@ -1,0 +1,308 @@
+# Настройки админки: https://bibi-azhar-edu.kz/admin
+# Описание параметров: https://sveltiacms.app/docs
+backend:
+  name: github
+  repo: Serik8686/bibi-azhar-edu.kz
+  branch: main
+  base_url: https://bibi-azhar-edu.kz
+  auth_endpoint: api/auth
+  auth_scope: public_repo
+  auth_methods: [oauth]
+  commit_messages:
+    create: 'Админка: добавлено «{{slug}}»'
+    update: 'Админка: изменено «{{slug}}»'
+    delete: 'Админка: удалено «{{slug}}»'
+    uploadMedia: 'Админка: загружен файл {{path}}'
+    deleteMedia: 'Админка: удалён файл {{path}}'
+
+site_url: https://bibi-azhar-edu.kz
+app_title: Бибі-Ажар – админка
+show_preview_links: false
+media_folder: public/img
+public_folder: /img
+
+# Фото с телефона уменьшаются сами
+media_libraries:
+  default:
+    config:
+      max_file_size: 24000000
+      filename_template: '{{year}}-{{month}}-{{day}}-{{uuid_short}}'
+      transformations:
+        raster_image: { format: webp, quality: 82, width: 1600, height: 1600 }
+  stock_assets: false
+  image_creation: { methods: [camera] }
+
+slug: { encoding: ascii, clean_accents: true }
+editor: { preview: false, assistant: false }
+
+fieldsets:
+  page:
+    - { name: text, label: Текст, widget: text, required: false, hint: 'Каждый абзац с новой строки. Короткая строка с двоеточием на конце станет заголовком.' }
+    - { name: photos, label: Фотографии, widget: image, multiple: true, required: false, choose_url: false, hint: 'Можно выбрать сразу несколько фото.' }
+    - name: docs
+      label: Документы
+      label_singular: документ
+      widget: list
+      required: false
+      collapsed: true
+      summary: '{{title}}'
+      fields:
+        - { name: title, label: Название }
+        - { name: file, label: Файл PDF, widget: file, required: false, choose_url: false, accept: .pdf, media_folder: /public/docs2, public_folder: /docs2, hint: 'До 24 МБ. Если файл загружен, откроется он.' }
+        - { name: pages, label: Или фото страниц, widget: image, multiple: true, required: false, choose_url: false, media_folder: /public/docs2, public_folder: /docs2, media_libraries: { default: { config: { transformations: { raster_image: { format: webp, quality: 85, width: 2200, height: 2200 } } } } } }
+        - { name: count, label: Сколько страниц, widget: number, value_type: int, required: false }
+    - name: links
+      label: Ссылки на Google Drive
+      label_singular: ссылку
+      widget: list
+      required: false
+      collapsed: true
+      summary: '{{title}}'
+      fields:
+        - { name: title, label: Название }
+        - { name: url, label: Ссылка, type: url, hint: 'В Google Drive включите доступ «Все, у кого есть ссылка».' }
+  items:
+    - name: items
+      label: Содержимое
+      label_singular: строку
+      widget: list
+      required: false
+      collapsed: true
+      summary: '{{text}}'
+      fields:
+        - { name: text, label: Текст, widget: text }
+        - { name: url, label: Ссылка, required: false, hint: 'Если пусто, будет просто текст.' }
+
+singletons:
+  - name: staff
+    label: Ұжым (сотрудники)
+    icon: groups
+    file: public/content/staff.json
+    fields:
+      - name: staff
+        label: Сотрудники
+        label_singular: сотрудника
+        widget: list
+        collapsed: true
+        summary: '{{name}} – {{role}}'
+        thumbnail: photo
+        hint: 'Порядок на сайте такой же, как здесь. Первый в группе «Басшылық» показывается как заведующая.'
+        fields:
+          - { name: name, label: ФИО }
+          - { name: role, label: Должность }
+          - { name: group, label: Группа на странице, widget: select, options: [Басшылық, Әкімшілік және мамандар, Педагогтар, Қызмет көрсетуші персонал] }
+          - { name: photo, label: Фото, widget: image, required: false, choose_url: false }
+  - name: home
+    label: Басты бет (главная)
+    icon: home
+    file: public/content/home.json
+    fields:
+      - { name: lead, label: Строка над приветствием, widget: text }
+      - { name: title, label: Приветствие }
+      - { name: slogan, label: Девиз }
+      - { name: text, label: Текст под девизом, widget: text }
+      - { name: hero, label: Главное фото, widget: image, choose_url: false }
+      - { name: about, label: Біз туралы (о нас), widget: text }
+      - name: facts
+        label: Цифры
+        label_singular: цифру
+        widget: list
+        collapsed: true
+        summary: '{{number}} {{text}}'
+        fields:
+          - { name: number, label: Цифра }
+          - { name: text, label: Подпись }
+      - { name: group1, label: Фото «Ертөстік», widget: image, choose_url: false }
+      - { name: group2, label: Фото «Алтын сақа», widget: image, choose_url: false }
+      - { name: galleryText, label: Текст над галереей, widget: text, required: false }
+      - { name: gallery, label: Галерея, widget: image, multiple: true, required: false, choose_url: false }
+  - name: contacts
+    label: Байланыс (контакты)
+    icon: call
+    file: public/content/contacts.json
+    fields:
+      - { name: address, label: Адрес }
+      - { name: phone, label: Телефон }
+      - { name: email, label: Почта, type: email }
+
+collections:
+  - name: sadik
+    label: Балабақша
+    icon: home
+    files:
+      - name: about
+        label: "Балабақша туралы"
+        file: public/content/pages/about.json
+        fields:
+          - include: page
+      - name: bin
+        label: "БСН және мекеме жарғысы"
+        file: public/content/pages/bin.json
+        fields:
+          - include: page
+      - name: license
+        label: "Лицензиялар"
+        file: public/content/pages/license.json
+        fields:
+          - include: page
+      - name: kids
+        label: "Балалар жетістіктері"
+        file: public/content/pages/kids.json
+        fields:
+          - include: page
+      - name: teachers
+        label: "Педагогтар жетістіктері"
+        file: public/content/pages/teachers.json
+        fields:
+          - include: page
+      - name: qual
+        label: "Педагогтардың біліктілік арттыруы"
+        file: public/content/pages/qual.json
+        fields:
+          - include: page
+      - name: press
+        label: "Мақала, газет, журналдар"
+        file: public/content/pages/press.json
+        fields:
+          - include: page
+      - name: council
+        label: "Қамқоршылық кеңес"
+        file: public/content/pages/council.json
+        fields:
+          - include: page
+      - name: ethics
+        label: "Әдеп кеңесі"
+        file: public/content/pages/ethics.json
+        fields:
+          - include: page
+  - name: metod
+    label: Әдістемелік жұмыс
+    icon: school
+    files:
+      - name: schedule
+        label: "Күн тәртібі, оқу іс-әрекет кестесі"
+        file: public/content/pages/schedule.json
+        fields:
+          - include: page
+      - name: matinee
+        label: "Ертеңгіліктер"
+        file: public/content/pages/matinee.json
+        fields:
+          - include: page
+      - name: school
+        label: "Балабақша мен мектеп арасындағы сабақтастық"
+        file: public/content/pages/school.json
+        fields:
+          - include: page
+      - name: tarbie
+        label: "«Біртұтас тәрбие» бағдарламасы"
+        file: public/content/pages/tarbie.json
+        fields:
+          - include: page
+          - { name: video, label: Видео, widget: file, required: false, choose_url: false, accept: video/mp4, media_folder: /public/vid, public_folder: /vid, hint: 'MP4 до 24 МБ.' }
+      - name: open
+        label: "Ашық ұйымдастырылған іс-әрекет"
+        file: public/content/pages/open.json
+        fields:
+          - include: page
+  - name: tanysu
+    label: Балабақшамен танысу
+    icon: photo_camera
+    files:
+      - name: yard
+        label: "Балабақша ауласы"
+        file: public/content/pages/yard.json
+        fields:
+          - include: page
+      - name: interior
+        label: "Балабақшаның ішкі суреттері"
+        file: public/content/pages/interior.json
+        fields:
+          - include: page
+      - name: ertostik
+        label: "«Ертөстік» ересек тобы"
+        file: public/content/pages/ertostik.json
+        fields:
+          - include: page
+      - name: altyn-saqa
+        label: "«Алтын сақа» ортаңғы тобы"
+        file: public/content/pages/altyn-saqa.json
+        fields:
+          - include: page
+  - name: ata
+    label: Ата-аналарға
+    icon: family_restroom
+    files:
+      - name: admission
+        label: "Балабақшаға тіркелу"
+        file: public/content/pages/admission.json
+        fields:
+          - include: page
+      - name: adaptation
+        label: "Баланың балабақшаға бейімделуі"
+        file: public/content/pages/adaptation.json
+        fields:
+          - include: page
+      - name: safety
+        label: "Қауіпсіздік шаралары"
+        file: public/content/pages/safety.json
+        fields:
+          - include: page
+      - name: consult
+        label: "Ата-аналар консультациялық пункті"
+        file: public/content/pages/consult.json
+        fields:
+          - include: page
+      - name: parent-school
+        label: "Аналар, әкелер, әжелер мектебінің жоспары"
+        file: public/content/pages/parent-school.json
+        fields:
+          - include: page
+  - name: densaulyk
+    label: Денсаулық
+    icon: favorite
+    files:
+      - name: exercises
+        label: "Белсенді жаттығулар"
+        file: public/content/pages/exercises.json
+        fields:
+          - include: page
+      - name: food
+        label: "Балалардың ас мәзірі"
+        file: public/content/pages/food.json
+        fields:
+          - include: page
+      - name: nurse
+        label: "Мейірбике бұрышы"
+        file: public/content/pages/nurse.json
+        fields:
+          - include: page
+      - name: sanbulletin
+        label: "Санбюллетень"
+        file: public/content/pages/sanbulletin.json
+        fields:
+          - include: page
+  - name: docs
+    label: Құжаттар
+    icon: folder
+    files:
+      - name: self
+        label: "Өзін-өзі бағалау"
+        file: public/content/pages/self.json
+        fields:
+          - include: page
+      - name: fixes
+        label: "Кемшіліктер мен толықтырулар"
+        file: public/content/pages/fixes.json
+        fields:
+          - name: rows
+            label: Блоки страницы
+            label_singular: блок
+            widget: list
+            collapsed: true
+            types:
+              - { name: heading, label: Большой заголовок, summary: '{{text}}', fields: [{ name: text, label: Текст, widget: text }] }
+              - { name: subheading, label: Заголовок, summary: '{{text}}', fields: [{ name: text, label: Текст, widget: text }] }
+              - { name: card, label: Карточка, summary: '{{text}}', fields: [{ name: text, label: Заголовок, widget: text }, { include: items }] }
+              - { name: row, label: Требование и что сделано, summary: '{{text}}', fields: [{ name: text, label: Требование, widget: text }, { include: items }] }
+          - include: page
